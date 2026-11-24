@@ -24,8 +24,6 @@ situation? _Jazākum Allah khayran_.
 
 \ANSWER
 
-_Wa ʿalaykum as-Salām wa raḥmatullāhi wa barakātuh_.
-
 In the Name of Allah, Most Gracious, Most Merciful.
 All praise and thanks are due to Allah, and peace and blessings be upon His
 Messenger.

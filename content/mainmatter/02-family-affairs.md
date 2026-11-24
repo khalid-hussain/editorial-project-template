@@ -71,8 +71,6 @@ a good job.
 
 \ANSWER
 
-_Wa ʿalaykum as-Salām wa raḥmatullāhi wa barakātuh_.
-
 In the Name of Allah, Most Gracious, Most Merciful.
 
 All praise and thanks are due to Allah, and peace and blessings be upon His
@@ -223,8 +221,6 @@ apply to them as non-Muslims? This is urgent, as I need to have an answer by
 today. Could you please help? _Jazākum Allah khayran_!
 
 \ANSWER
-
-_Wa ʿalaykum as-Salām wa raḥmatullāhi wa barakātuh_.
 
 In the Name of Allah, Most Gracious, Most Merciful.
 All praise and thanks are due to Allah, and peace and blessings be upon His Messenger.
@@ -410,7 +406,6 @@ fine. We have a feeling that we are doing something wrong. Please help.
 
 \ANSWER
 
-_Wa ʿalaykum as-Salām wa raḥmatullāhi wa barakātuh_.
 In the Name of Allah, Most Gracious, Most Merciful.
 
 All praise and thanks are due to Allah, and peace and blessings be upon His
@@ -435,8 +430,6 @@ _As-Salāmu ʿalaykum_, I’m sorry if I asked something wrong. Is a blow job [o
 sex] allowed in Islam? My intention is to know the legality, not to make fun.
 
 \ANSWER
-
-_Wa ʿalaykum as-Salām wa raḥmatullāhi wa barakātuh_.
 
 In the Name of Allah, Most Gracious, Most Merciful.
 All praise and thanks are due to Allah, and peace and blessings be upon His Messenger.
@@ -629,8 +622,6 @@ until our wedding night. Could you please advise me?
 
 \ANSWER
 
-_Wa ʿalaykum as-Salām wa raḥmatullāhi wa barakātuh_.
-
 In the Name of Allah, Most Gracious, Most Merciful.
 All praise and thanks are due to Allah, and peace and blessings be upon His Messenger.
 
@@ -687,8 +678,6 @@ Islam while there is heavy punishment for _zinā_? And if the above two are okay
 then what is _zinā_?
 
 \ANSWER
-
-_Wa ʿalaykum as-Salām wa raḥmatullāhi wa barakātuh_.
 
 In the Name of Allah, Most Gracious, Most Merciful.
 All praise and thanks are due to Allah, and peace and blessings be upon His Messenger.
@@ -764,8 +753,6 @@ for the sake of the boy? _Jazākum Allah khayran_.
 
 \ANSWER
 
-_Wa ʿalaykum as-Salām wa raḥmatullāhi wa barakātuh_.
-
 In the Name of Allah, Most Gracious, Most Merciful.
 All praise and thanks are due to Allah, and peace and blessings be upon His Messenger.
 
@@ -817,8 +804,6 @@ and raised as Muslims. _Jazākum Allah khayran_.
 
 \ANSWER
 
-_Wa ʿalaykum as-Salām wa raḥmatullāhi wa barakātuh_.
-
 In the Name of Allah, Most Gracious, Most Merciful.
 All praise and thanks are due to Allah, and peace and blessings be upon His Messenger.
 
@@ -868,8 +853,6 @@ these reasons:
     am I supposed to do in such a situation?
 
 \ANSWER
-
-_Wa ʿalaykum as-Salām wa raḥmatullāhi wa barakātuh_.
 
 In the Name of Allah, Most Gracious, Most Merciful.
 All praise and thanks are due to Allah, and peace and blessings be upon His Messenger.
@@ -1101,8 +1084,6 @@ doctor, her husband does not have any problem except during copulation.
 
 \ANSWER
 
-_Wa ʿalaykum as-Salām wa raḥmatullāhi wa barakātuh_.
-
 In the Name of Allah, Most Gracious, Most Merciful.
 All praise and thanks are due to Allah, and peace and blessings be upon His Messenger.
 
@@ -1202,8 +1183,6 @@ Jannah? I know that married couples do meet, but what about if they are divorced
 and still love each other? _Jazākum Allah khayran_.
 
 \ANSWER
-
-_Wa ʿalaykum as-Salām wa raḥmatullāhi wa barakātuh_.
 
 In the Name of Allah, Most Gracious, Most Merciful.
 All praise and thanks are due to Allah, and peace and blessings be upon His Messenger.

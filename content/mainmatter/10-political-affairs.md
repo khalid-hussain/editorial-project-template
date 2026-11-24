@@ -28,8 +28,6 @@ _Jazāk Allahu khayran_.
 
 \ANSWER
 
-_Wa ʿalaykum as-Salām wa raḥmatullāhi wa barakātuh_.
-
 In the Name of Allah, Most Gracious, Most Merciful.
 All praise and thanks are due to Allah, and peace and blessings be upon His
 Messenger.
@@ -77,8 +75,6 @@ to our Palestinian brothers over the enemies of Allah.
 
 \ANSWER
 
-_Wa ʿalaykum as-Salām wa raḥmatullāhi wa barakātuh_.
-
 In the Name of Allah, Most Gracious, Most Merciful.
 All praise and thanks are due to Allah, and peace and blessings be upon His
 Messenger.
@@ -107,6 +103,10 @@ the oppressors.
 
 Allah Almighty knows best.
 
+
+
+
+
 ### Martyrdom operations carried out by the Palestinians
 
 \QUESTION{201}{3}{10}{Submitted by Ihsaan from South Africa on Mar 31 ,2003}
@@ -115,8 +115,6 @@ _As-Salāmu ʿalaykum_. The question of suicide bombing remains a serious concer
 for many Muslims. Could you please clarify this issue? Thank you in advance.
 
 \ANSWER
-
-_Wa ʿalaykum as-Salām wa raḥmatullāhi wa barakātuh_.
 
 In the Name of Allah, Most Gracious, Most Merciful.
 All praise and thanks are due to Allah, and peace and blessings be upon His
@@ -134,6 +132,8 @@ the Occupied Land is not suicide but is a legitimate self-defense known as
 martyrdom operations or _al-ʿamaliyyāt al-istishhādiyyah_.
 
 Allah Almighty knows best.
+
+
 
 
 
@@ -161,8 +161,6 @@ dealing with the difficulty.”
 What’s your stance and answer?
 
 \ANSWER
-
-_Wa ʿalaykum as-Salām wa raḥmatullāhi wa barakātuh_.
 
 In the Name of Allah, Most Gracious, Most Merciful.
 All praise and thanks are due to Allah, and peace and blessings be upon His
@@ -358,8 +356,6 @@ Muslims---all over the world---serve the Palestinian issue?
 
 \ANSWER
 
-_Wa ʿalaykum as-Salām wa raḥmatullāhi wa barakātuh_.
-
 In the Name of Allah, Most Gracious, Most Merciful.
 All praise and thanks are due to Allah, and peace and blessings be upon His
 Messenger.
@@ -488,6 +484,9 @@ influential partners and citizens for the betterment of mankind!
 
 All in all, there must be a change and shift in the status of Muslims living in
 the West!
+
+
+
 
 ### Supporting war victims, including Lebanon
 
@@ -850,8 +849,6 @@ in Palestine, Iraq, etc., through the Internet.
 
 \ANSWER
 
-_Wa ʿalaykum as-Salām wa raḥmatullāhi wa barakātuh_.
-
 In the Name of Allah, Most Gracious, Most Merciful.
 All praise and thanks are due to Allah, and peace and blessings be upon His
 Messenger.
@@ -890,8 +887,6 @@ to the occupation. Is it permissible for a Muslim to assist the occupation in
 killing or capturing Iraqis?
 
 \ANSWER
-
-_Wa ʿalaykum as-Salām wa raḥmatullāhi wa barakātuh_.
 
 In the Name of Allah, Most Gracious, Most Merciful.
 All praise and thanks are due to Allah, and peace and blessings be upon His
@@ -1010,8 +1005,6 @@ enlighten the Muslim ummah since this is difficult in many Muslim countries
 today?
 
 \ANSWER
-
-_Wa ʿalaykum as-Salām wa raḥmatullāhi wa barakātuh_.
 
 In the Name of Allah, Most Gracious, Most Merciful.
 All praise and thanks are due to Allah, and peace and blessings be upon His

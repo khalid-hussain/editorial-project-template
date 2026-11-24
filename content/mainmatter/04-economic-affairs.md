@@ -15,8 +15,6 @@ _As-Salāmu ʿalaykum_, Can a Muslim work for a non-Muslim police force?
 
 \ANSWER
 
-_Waʿalaykum as-Salām wa raḥmatullāhi wa barakātuh_.
-
 In the Name of Allah, Most Gracious, Most Merciful.
 All praise and thanks are due to Allah, and peace and blessings be upon His Messenger.
 
@@ -49,8 +47,6 @@ are supposed to translate any materials submitted to them; otherwise, they may
 lose their jobs. _Jazākum Allah khayran_.
 
 \ANSWER
-
-_Wa ʿalaykum as-Salām wa raḥmatullāhi wa barakātuh_.
 
 In the Name of Allah, Most Gracious, Most Merciful.
 All praise and thanks are due to Allah, and peace and blessings be upon His Messenger.
@@ -164,8 +160,6 @@ Is it permissible to do so, particularly where the Muslim community is a
 minority?
 
 \ANSWER
-
-_Wa ʿalaykum as-Salām wa raḥmatullāhi wa barakātuh_.
 
 In the Name of Allah, Most Gracious, Most Merciful.
 All praise and thanks are due to Allah, and peace and blessings be upon His Messenger.

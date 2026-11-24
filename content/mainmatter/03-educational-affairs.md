@@ -29,8 +29,6 @@ thankful. _Jazākum Allah khayran_.
 
 \ANSWER
 
-_Waʿalaykum as-Salām wa raḥmatullāhi wa barakātuh_.
-
 In the Name of Allah, Most Gracious, Most Merciful.
 All praise and thanks are due to Allah, and peace and blessings be upon His Messenger.
 
@@ -118,8 +116,6 @@ Does one get reward for listening to the Qurʾān? In today’s modern world CDs
 the Qurʾān are easily accessible. Should one have _wuḍūʾ_ to listen to them?
 
 \ANSWER
-
-_Wa ʿalaykum as-Salām wa raḥmatullāhi wa barakātuh_.
 
 In the Name of Allah, Most Gracious, Most Merciful.
 All praise and thanks are due to Allah, and peace and blessings be upon His Messenger.

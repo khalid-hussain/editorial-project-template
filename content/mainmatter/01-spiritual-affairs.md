@@ -162,7 +162,6 @@ and get on with the rest of my life? Hope you can help _inshāʾ Allah_!
 
 \ANSWER
 
-_Wa ʿalaykum as-Salām wa raḥmatullāhi wa barakātuh_.
 In the Name of Allah, Most Gracious, Most Merciful.
 All praise and thanks are due to Allah, and peace and blessings be upon His
 Messenger.
@@ -187,7 +186,6 @@ should he discard it? Thank you.
 
 \ANSWER
 
-_Wa ʿalaykum as-Salām wa raḥmatullāhi wa barakātuh_.
 In the Name of Allah, Most Gracious, Most Merciful.
 All praise and thanks are due to Allah, and peace and blessings be upon His
 Messenger.
@@ -258,8 +256,6 @@ changed the channel immediately. Is my oath valid or not?
 
 \ANSWER
 
-_Wa ʿalaykum as-Salām wa raḥmatullāhi wa barakātuh_.
-
 In the Name of Allah, Most Gracious, Most Merciful.
 All praise and thanks are due to Allah, and peace and blessings be upon His Messenger.
 
@@ -307,7 +303,6 @@ of stuff like that; would one be held to account for it as a bad deed?
 
 \ANSWER
 
-_Waʿalaykum as-Salām wa raḥmatullāhi wa barakātuh_.
 In the Name of Allah, Most Gracious, Most Merciful.
 All praise and thanks are due to Allah, and peace and blessings be upon His Messenger.
 
@@ -375,7 +370,6 @@ recitation, etc. What should I do to get rid of this severe _waswasah_?
 
 \ANSWER
 
-_Wa ʿalaykum as-Salām wa raḥmatullāhi wa barakātuh_.
 In the Name of Allah, Most Gracious, Most Merciful.
 All praise and thanks are due to Allah, and peace and blessings be upon His Messenger.
 
@@ -400,36 +394,38 @@ Allah Almighty knows best.
 
 \QUESTION{11}{11}{1}{Submitted by Abdur Raheem from the United Kingdom on May 12, 2003}
 
-The imam who leads the community in our Jumuʿah prayers has cited weak hadiths and false stories. Can we pray behind him? What shall we do?
+The imam who leads the community in our Jumuʿah prayers has cited weak _hadiths_
+and false stories. Can we pray behind him? What shall we do?
 
 \ANSWER
 
 In the Name of Allah, Most Gracious, Most Merciful.
 All praise and thanks are due to Allah, and peace and blessings be upon His Messenger.
 
-Good imams are expected to have wide knowledge of the hadiths that they discuss.
-However, there is no harm in mentioning a weak hadith that doesn’t contain an
-obligation or prohibition that is not supported by other evidence. Citing a weak
-hadith is warranted when it helps in strengthening or fostering the belief and
-fear of Allah. However, the community imam should not state any false stories as
-it is forbidden to do so. Having said this, I add that stating false stories or
-weak hadiths should not change the status of the imam. Thus, you should continue
-praying behind him.
+Good imams are expected to have wide knowledge of the _hadiths_ that they
+discuss. However, there is no harm in mentioning a weak _hadith_ that doesn’t
+contain an obligation or prohibition that is not supported by other evidence.
+Citing a weak _hadith_ is warranted when it helps in strengthening or fostering
+the belief and fear of Allah. However, the community imam should not state any
+false stories as it is forbidden to do so. Having said this, I add that stating
+false stories or weak _hadiths_ should not change the status of the imam. Thus,
+you should continue praying behind him.
 
-Furthermore, you should try to inform him about the status of those weak hadiths
-or false stories. You need to employ wisdom in reminding or correcting this type
-of mistake from your imam.
+Furthermore, you should try to inform him about the status of those weak
+_hadiths_ or false stories. You need to employ wisdom in reminding or correcting
+this type of mistake from your imam.
 
 Of course, you should also know that scholars have differing opinions about the
-authenticity of many hadiths, meaning that a hadith could be weak according to a
-certain imam, but the same hadith could be authentic according to another imam.
+authenticity of many _hadiths_, meaning that a _hadith_ could be weak according
+to a certain imam, but the same _hadith_ could be authentic according to another
+imam.
 
-Therefore, you should be certain about the weakness of a hadith before raising
-an objection. For instance, Sheikh Al-Albānī (may Allah bless his soul) has
-graded many hadiths as weak which were considered authentic according to Imam
-Al-Tirmidhī, Imam  Al-Nasāʾī, Imam  Abū Dāwūd and Imam Ibn Mājah. Some other
-scholars have graded certain hadiths as weak that Al-Albānī graded authentic.
-All in all, there should not be a fight or dispute about this matter.
+Therefore, you should be certain about the weakness of a _hadith_ before raising
+an objection. For instance, Sheikh Al-Albānī \hon{\M_HIM}{\BODY} has graded many
+_hadiths_ as weak which were considered authentic according to Imam Al-Tirmidhī,
+Imam Al-Nasāʾī, Imam Abū Dāwūd, and Imam Ibn Mājah. Some other scholars have
+graded certain _hadiths_ as weak that Al-Albānī graded authentic. All in all,
+there should not be a fight or dispute about this matter.
 
 Allah Almighty knows best.
 
@@ -617,7 +613,7 @@ Allah Almighty knows best.
 
 \QUESTION{18}{18}{1}{Submitted by Imam on May 12, 2003}
 
-Dear Sheikh. As-Salāmu ʿalaykum. I’d like to know whether it’s _sunnah_ or _wājib_
+Dear Sheikh. _As-Salāmu ʿalaykum_. I’d like to know whether it’s _sunnah_ or _wājib_
 to cover the head in prayer. This is of course for men.
 
 \ANSWER
@@ -1277,8 +1273,6 @@ experience in hajj? What are the distinctive features of such an experience?
 
 \ANSWER
 
-_Wa ʿalaykum as-Salāmu wa raḥmatullāhi wa barakātuh_.
-
 In the Name of Allah, Most Gracious, Most Merciful.
 
 All praise and thanks are due to Allah, and peace and blessings be upon His
@@ -1446,8 +1440,6 @@ most reward from it?
 
 \ANSWER
 
-_Wa ʿalaykum as-Salām wa raḥmatullāhi wa barakātuh_.
-
 There are many ways of preparing for the Hajj spiritually. In fact, one needs to
 prepare themself spiritually before going to the Holy Land. This preparation
 should start by having strong _īmān_ and sincerity, repenting to Allah, and
@@ -1481,8 +1473,6 @@ pilgrimage, the pilgrims shorten their prayers on the day of ʿArafah at both
 and other _nawāfil_ prayers at Muzdalifah and Minā?
 
 \ANSWER
-
-_Wa ʿalaykum as-Salām wa raḥmatullāhi wa barakātuh_.
 
 In the Name of Allah, Most Gracious, Most Merciful.
 
@@ -1603,8 +1593,6 @@ by Prophet Muhammad \hon{\PBUH}{\BODY} and the lessons behind it for all Muslims
 in this modern world?
 
 \ANSWER
-
-_Wa ʿalaykum as-Salam wa raḥmatullāhi wa barakātuh_.
 
 In the Name of Allah, Most Gracious, Most Merciful.
 
@@ -1822,8 +1810,6 @@ Could you please answer the following questions in brief?
 
 \ANSWER
 
-_Wa ʿalaykum as-Salām wa raḥmatullāhi wa barakātuh_.
-
 In the Name of Allah, Most Gracious, Most Merciful.
 
 All praise and thanks are due to Allah, and peace and blessings be upon His
@@ -1865,8 +1851,6 @@ The Miʿrāj took place from Al-Aqṣā Mosque. Do you see any significance in t
 that we Muslims should realise?
 
 \ANSWER
-
-_Wa ʿalaykum as-Salām wa raḥmatullāhi wa barakātuh_.
 
 In the Name of Allah, Most Gracious, Most Merciful.
 
@@ -1979,8 +1963,6 @@ khayran_.
 
 \ANSWER
 
-_Wa ʿalaykum as-Salām wa raḥmatullāhi wa barakātuh_.
-
 In the Name of Allah, Most Gracious, Most Merciful.
 
 All praise and thanks are due to Allah, and peace and blessings be upon His
@@ -2072,8 +2054,6 @@ The occasion of Isrāʾ and Miʿrāj is approaching. What is the best way Muslim
 can celebrate such occasion bearing in mind the status quo of the Muslim world?
 
 \ANSWER
-
-_Wa ʿalaykum as-Salām wa raḥmatullāhi wa barakātuh_.
 
 In the Name of Allah, Most Gracious, Most Merciful.
 
@@ -2233,8 +2213,6 @@ Allāh al-ʿAẓīm" after reciting the Qurʾān is an innovation (_bidʿah_) or
 wiping the face after making _duʿāʾ_ a _bidʿah_ too? _Jazākum Allah khayran_.
 
 \ANSWER
-
-_Wa ʿalaykum as-Salām wa raḥmatullāhi wa barakātuh_.
 
 In the Name of Allah, Most Gracious, Most Merciful.
 

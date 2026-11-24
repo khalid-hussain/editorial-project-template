@@ -17,9 +17,7 @@ hands over my socks or do I have to remake my whole _wuḍūʾ_? Also, can you g
 into much more detail as to what seclusion (_khalwah_) is, so that there is no
 ambiguity amongst the people?
 
-Answer
-
-_Wa ʿalaykum as-Salām wa raḥmatullāhi wa barakātuh_.
+\ANSWER
 
 In the Name of Allah, Most Gracious, Most Merciful.
 All praise and thanks are due to Allah, and peace and blessings be upon His
@@ -49,8 +47,6 @@ skin-to-skin contact whatsoever? What if you go out as a group in public areas?
 Is it _haram_? Thank you for your time. _Jazākum Allah khayran_.
 
 Answer
-
-_Wa ʿalaykum as-Salām wa raḥmatullāhi wa barakātuh_.
 
 In the Name of Allah, Most Gracious, Most Merciful.
 All praise and thanks are due to Allah, and peace and blessings be upon His
@@ -157,8 +153,6 @@ _Asalamu ʿalaykum_, is participating in discussion forums allowed for Muslim
 women? Is it like talking to non-_mahrams_ or not?
 
 \ANSWER
-
-_Wa ʿalaykum as-Salām wa raḥmatullāhi wa barakātuh_.
 
 In the Name of Allah, Most Gracious, Most Merciful.
 All praise and thanks are due to Allah, and peace and blessings be upon His
@@ -289,8 +283,6 @@ beach?
 
 \ANSWER
 
-_Wa ʿalaykum as-Salām wa raḥmatullāhi wa barakātuh_.
-
 In the Name of Allah, Most Gracious, Most Merciful.
 All praise and thanks are due to Allah, and peace and blessings be upon His
 Messenger.
@@ -315,8 +307,6 @@ Dear scholar of Islam, _As-Salāmu ʿalaykum_. I would like to ask what makes a
 group or party become a sect? Is it not the change in agenda?
 
 \ANSWER
-
-_Wa ʿalaykum as-Salām wa raḥmatullāhi wa barakātuh_.
 
 In the Name of Allah, Most Gracious, Most Merciful.
 All praise and thanks are due to Allah, and peace and blessings be upon His
@@ -390,7 +380,7 @@ to the propagation of Islam around the world. May Allah bless them.
 
 Yet, as any group, they do have weaknesses and strengths, and nobody can claim
 any group is perfect. Saying that, I would point out that they need to improve
-and re-evaluate their methods of daʿwah. In other words, they have to develop
+and re-evaluate their methods of _daʿwah_. In other words, they have to develop
 their mechanism and methods to be at the level of challenges to Islam nowadays,
 especially in terms of spreading and propagating Islam in the Western world.
 
@@ -493,8 +483,6 @@ a form of false accusation or scandalising? What kind of advice do you give in
 this regard?
 
 \ANSWER
-
-_Wa ʿalaykum as-Salām wa raḥmatullāhi wa barakātuh_.
 
 In the Name of Allah, Most Gracious, Most Merciful.
 All praise and thanks are due to Allah, and peace and blessings be upon His
@@ -643,8 +631,6 @@ to help spread the Word of Allah? Thank you.
 
 \ANSWER
 
-_Wa ʿalaykum as-Salām wa raḥmatullāhi wa barakātuh_.
-
 In the Name of Allah, Most Gracious, Most Merciful.
 All praise and thanks are due to Allah, and peace and blessings be upon His Messenger.
 
@@ -671,6 +657,7 @@ purified can touch” doesn’t mean non-Muslims but, rather, the devils. Verse
 overhearing it.”
 
 Allah Almighty knows best.
+
 
 
 \QUESTION{141}{20}{5}{Submitted by Saeed from Pakistan on Aug 25, 2003}
@@ -776,6 +763,7 @@ integration, cooperation, communication and good neighbourly relations with
 others at all levels.
 
 Allah Almighty knows best.
+
 
 
 \QUESTION{144}{23}{5}{Submitted by Tayeb from Afghanistan on Nov 28, 2005}
@@ -1082,8 +1070,6 @@ country unless it is for learning or _daʿwah_?
 
 \ANSWER
 
-_Waʿalaykum as-Salām wa raḥmatullāhi wa barakātuh_.
-
 In the Name of Allah, Most Gracious, Most Merciful.
 All praise and thanks are due to Allah, and peace and blessings be upon His Messenger.
 
@@ -1115,8 +1101,6 @@ participate in voluntary action or activities with non-Muslims?
 ::: {custom-style="ANSWER"}
 Answer 1
 :::
-
-_Wa ʿalaykum as-Salām wa raḥmatullāhi wa barakātuh_.
 
 In the Name of Allah, Most Gracious, Most Merciful.
 All praise and thanks are due to Allah, and peace and blessings be upon His Messenger.

@@ -33,8 +33,6 @@ workforce, too? What should the Muslims in France do?
 
 \ANSWER
 
-_Wa ʿalaykum as-Salām wa raḥmatullāhi wa barakātuh_.
-
 In the Name of Allah, Most Gracious, Most Merciful.
 All praise and thanks are due to Allah, and peace and blessings be upon His
 Messenger.
@@ -118,8 +116,6 @@ but what do you say to women who make their veil attractive by accessories? What
 type of veil should one wear?
 
 \ANSWER
-
-_Waʿalaykum as-Salām wa raḥmatullāhi wa barakātuh_.
 
 In the Name of Allah, Most Gracious, Most Merciful.
 All praise and thanks are due to Allah, and peace and blessings be upon His
@@ -289,8 +285,6 @@ face in a beauty parlor?
 
 \ANSWER
 
-_Wa ʿalaykum as-Salām wa raḥmatullāhi wa barakātuh_.
-
 In the Name of Allah, Most Gracious, Most Merciful.
 All praise and thanks are due to Allah, and peace and blessings be upon His
 Messenger.
@@ -315,6 +309,10 @@ to tamper with Allah’s creation.’ And whoever takes Satan as a guardian inst
 of Allah has certainly suffered a tremendous loss,” (Al-Nisāʾ, 4:119).
 
 Allah Almighty knows best.
+
+
+
+
 
 ## Miscellaneous Matters
 
@@ -438,8 +436,6 @@ _As-Salāmu ʿalaykum_. Is the _diyyah_ of women half that of men in an Islamic
 state? Thanks, and best regards.
 
 \ANSWER
-
-_Wa ʿalaykum as-Salām wa raḥmatullāhi wa barakātuh_.
 
 In the Name of Allah, Most Gracious, Most Merciful.
 All praise and thanks are due to Allah, and peace and blessings be upon His
