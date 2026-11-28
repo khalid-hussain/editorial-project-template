@@ -26,6 +26,13 @@ and blessings be upon His Messenger.
 :::
 }
 
+\define{\ALLAH_KNOWS_BEST}{
+::: {custom-style="allah-knows-best"}
+• _Allah Almighty knows best._ •
+:::
+}
+
+
 \define{\SC{term}}{[\term]{.smallcaps}}
 
 \mode{standard}{cpp}
