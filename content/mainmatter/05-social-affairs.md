@@ -699,6 +699,8 @@ another variant of ‘second-class citizens’?
 
 \ANSWER
 
+\ANS_INTRO
+
 Thank you for your question.
 
 The term _dhimmī_ has a great meaning in Islam. It means the person whom deserves
@@ -736,6 +738,8 @@ How does Islam view non-Muslim minorities. Are they considered citizens of the
 country where they live, or what? What is their legal position?
 
 \ANSWER
+
+\ANS_INTRO
 
 Thank you for your question. As I said earlier, non-Muslim minorities are
 considered citizens of the countries where they live. They are not second- or
@@ -776,14 +780,14 @@ therefore, some questions need to be answered:
 
 \ANSWER
 
-Thank you for your question.
+\ANS_INTRO
 
-Certainly, there is no problem with giving any other name to _jizyah_; in fact,
-Caliph ʿUmar \hon{\P_HIM}{\BODY} did exactly that upon the request of
-non-Muslims in his era. The name is not important but the essence, which I
-translated as a contribution from non-Muslims to the economy of the state.
-Accordingly, there is no prohibition in changing the name if non-Muslims want
-so.
+Thank you for your question. Certainly, there is no problem with giving any
+other name to _jizyah_; in fact, Caliph ʿUmar \hon{\P_HIM}{\BODY} did exactly
+that upon the request of non-Muslims in his era. The name is not important but
+the essence, which I translated as a contribution from non-Muslims to the
+economy of the state. Accordingly, there is no prohibition in changing the name
+if non-Muslims want so.
 
 Yes, _jizyah_ is very similar to _zakat_ paid by Muslims with some differences
 in terms of the amount and types of the wealth. In other words, the _zakat_
@@ -803,12 +807,13 @@ called _jizyah_. Is this not a form of discrimination against non-Muslims?
 
 \ANSWER
 
-Thank you for your question.
+\ANS_INTRO
 
-_Jizyah_ refers to a tax that is paid by non-Muslims to the Muslim state as a
-contribution to defend them and protect them in case of any war or to provide
-them the basic needs when they will need it due to old age or illness, etc. In
-other words, it is equivalent to _zakat_ that the rich Muslims must pay.
+Thank you for your question. _Jizyah_ refers to a tax that is paid by
+non-Muslims to the Muslim state as a contribution to defend them and protect
+them in case of any war or to provide them the basic needs when they will need
+it due to old age or illness, etc. In other words, it is equivalent to _zakat_
+that the rich Muslims must pay.
 
 During the lifetime of the Prophet \hon{\PBUH}{\BODY} and the reign of Abū Bakr
 and ʿUmar \hon{\P_TWO}{\BODY}, _zakat_ was a state affair; it was collected and
@@ -850,6 +855,8 @@ liable to _jizyah_?
 
 \ANSWER
 
+\ANS_INTRO
+
 Thank you for your question. As I said earlier, _jizyah_ is a tax or monetary
 contribution from capable non-Muslims to the economy of the state. It is similar
 to _zakat_, which used to be paid by Muslims to the state at the time of the
@@ -879,22 +886,23 @@ non-Muslims in Islamic countries?
 
 \ANSWER
 
-Thank you for your question.
+\ANS_INTRO
 
-It is the duty of just and fair rulers to provide followers of all faiths with
-decent and clean places of worship in order to enable them to perform their
-worship in security and harmony. In this regard, there is no harm or prohibition
-for Muslim rulers to construct places of worship or provide lands for
-construction for non-Muslim minorities in Islamic countries. At the same time,
-Muslim minorities in non-Islamic countries should also be provided with decent
-and clean places of worship (mosques). This treatment is based on the concept of
-respect of religion that must be practiced by rulers who are responsible for all
-citizens regardless of their religions. I stress that building a place of
-worship should not be seen as a personal contribution from the rulers; rather,
-it has to be taken from the national budget, which represents common
-contributions of all citizens regardless of their faiths and religions. So, it
-is justified if a ruler constructs places of worship for minorities who have
-positively contributed to the national economy or budget!
+Thank you for your question. It is the duty of just and fair rulers to provide
+followers of all faiths with decent and clean places of worship in order to
+enable them to perform their worship in security and harmony. In this regard,
+there is no harm or prohibition for Muslim rulers to construct places of worship
+or provide lands for construction for non-Muslim minorities in Islamic
+countries. At the same time, Muslim minorities in non-Islamic countries should
+also be provided with decent and clean places of worship (mosques). This
+treatment is based on the concept of respect of religion that must be practiced
+by rulers who are responsible for all citizens regardless of their religions. I
+stress that building a place of worship should not be seen as a personal
+contribution from the rulers; rather, it has to be taken from the national
+budget, which represents common contributions of all citizens regardless of
+their faiths and religions. So, it is justified if a ruler constructs places of
+worship for minorities who have positively contributed to the national economy
+or budget!
 
 Allah Almighty knows best.
 
@@ -907,6 +915,8 @@ parliamentary elections; their slogan is “Islam is the Solution”. Doesn’t 
 slogan represent a threat for the Christian minority living there?
 
 \ANSWER
+
+\ANS_INTRO
 
 Certainly, history is the witness that the real Islam has never been and will
 never be a threat for non-Muslims. Almost 800 years of the presence of Islam and
@@ -1249,6 +1259,8 @@ khayran_.
 
 \ANSWER
 
+\ANS_INTRO
+
 Volunteering refers to doing an activity of one’s own will and without being
 paid for it or without expecting any material reward for it.
 
@@ -1355,6 +1367,8 @@ Is there any Islamic ruling regarding making fun of Islam and Muslims if a
 Muslim does it?
 
 \ANSWER
+
+\ANS_INTRO
 
 Islam always calls upon Muslims to master their religion and enhance their
 knowledge of it.
@@ -1485,6 +1499,8 @@ send it back to the shelter, for the kids enjoy having it around. _Jazākum Alla
 khayran_.
 
 \ANSWER
+
+\ANS_INTRO
 
 Islam calls upon Muslims to fear Allah in everything including animals. Islam
 also calls upon Muslims to be gentle and nice to everything and at all times,

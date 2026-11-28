@@ -228,6 +228,8 @@ khayran_.
 
 \ANSWER
 
+\ANS_INTRO
+
 Certainly, Muslim scholars have moral and intellectual duties and obligations
 toward this fair and human cause. They must highlight at all levels the evil
 humiliations and treatments that have been going on against Palestinians for
@@ -264,6 +266,8 @@ its elected government, what is the role of Muslim scholars regarding this
 crisis?
 
 \ANSWER
+
+\ANS_INTRO
 
 First and foremost, let us pray to the Almighty to put a quick end to the
 atrocities and oppression of the beloved Palestinian people. They have been
@@ -314,6 +318,8 @@ Respected scholar, I’d like to know the Islamic ruling on hacking web sites th
 serve the American and Israeli interests on the internet.
 
 \ANSWER
+
+\ANS_INTRO
 
 Your question seems too general. Islam stands for cooperation and communication
 with nations who are not seeking to fight and destroy us. This is clearly stated
@@ -417,10 +423,11 @@ cannot get to it?
 
 \ANSWER
 
-Thank you for your kind question.
+\ANS_INTRO
 
-Indeed, we shall think and share the feelings of those beloved brothers and
-sisters who are living under oppression and occupation for almost a decade.
+Thank you for your kind question. Indeed, we shall think and share the feelings
+of those beloved brothers and sisters who are living under oppression and
+occupation for almost a decade.
 
 As to how to share with them in the reward of defending Al-Aqṣā, that could be
 done in various ways to the best of our abilities. Start by praying for them,
@@ -450,6 +457,8 @@ despite the fact that some Western governments are silent and others seem to be
 supporting the Israeli aggression?
 
 \ANSWER
+
+\ANS_INTRO
 
 Thank you. It is common knowledge that there are many decent and concerned
 people in the West. In other words, there are a lot of Westerners, whether
@@ -486,12 +495,12 @@ Palestine and Lebanon?
 
 \ANSWER
 
-Thanks for your kind question.
+\ANS_INTRO
 
-First and foremost, let us pray to the Almighty to accept those brothers and
-sisters who lost their lives among the martyrs (_shuhadāʾ_) as they were all
-victims of very unjust aggression. May Allah forgive them and accept them all in
-Paradise.
+Thanks for your kind question. First and foremost, let us pray to the Almighty
+to accept those brothers and sisters who lost their lives among the martyrs
+(_shuhadāʾ_) as they were all victims of very unjust aggression. May Allah
+forgive them and accept them all in Paradise.
 
 Indeed, it is very disheartening and difficult to see helpless and innocent
 people being killed and genocided while “the civilised world” watches! I don’t
@@ -521,6 +530,8 @@ How to stop the aggression on Lebanon and how to change the public opinion in
 favour of the oppressed peoples in Lebanon and Palestine?
 
 \ANSWER
+
+\ANS_INTRO
 
 Thank you. There are different ways and means that could be proposed to put a
 quick end to these atrocities. Among those means peaceful mass protests around
@@ -554,6 +565,8 @@ In the light of the war against Lebanon, who is to blame? Should we blame
 Hizbullah or the Israeli aggression?
 
 \ANSWER
+
+\ANS_INTRO
 
 Thank you. Right now, there is no reason for debating or arguing or becoming
 busy in finding who should be blamed for this aggression and atrocities. All
@@ -589,6 +602,8 @@ martyred for the sake of Allah?
 
 \ANSWER
 
+\ANS_INTRO
+
 Thank you for your kind feelings towards the brothers and sisters in Lebanon.
 Indeed, those brothers and sisters who lost their lives in the ongoing
 aggression are all considered _shuhadāʾ_! However, Islam stands for better
@@ -614,6 +629,8 @@ intellectual jihad!
 How can aid reach the beleaguered victims under occupation?
 
 \ANSWER
+
+\ANS_INTRO
 
 Thank you. The UN has managed to convince the aggressors and oppressors to allow
 the humanitarian aid to reach the victims of the organised killing and
@@ -714,11 +731,11 @@ Muslim individuals and governments toward Palestine?
 
 \ANSWER
 
-Thank you for your question.
+\ANS_INTRO
 
-I believe that all Muslims must do their best to assist oppressed Palestinian
-people in all possible ways. They must remember them in their supplications. It
-is a duty upon every Muslim to do so.
+Thank you for your question. I believe that all Muslims must do their best to
+assist oppressed Palestinian people in all possible ways. They must remember
+them in their supplications. It is a duty upon every Muslim to do so.
 
 As for the specific role of Muslim individuals and governments, I believe that
 there must be coordination and cooperation between the people and their
@@ -754,6 +771,8 @@ Western economic blockade against the Palestinian government? _Jazākum Allahu
 khayran_.
 
 \ANSWER
+
+\ANS_INTRO
 
 This issue has political and human aspects. The Muslim governments, including
 the Palestinian government, must find decent and comprehensive solutions to this
@@ -927,13 +946,13 @@ this?
 
 \ANSWER
 
-Thanks a lot for your question.
+\ANS_INTRO
 
-Indeed, it is very painful and disheartening to see most of our leaders choosing
-silence in regards to this genocide and terror against innocent people! We call
-upon all of them to openly and unconditionally condemn this aggression and
-exercise all statesmanship rights in ending the suffering of the people of
-Palestine, Iraq and Lebanon!
+Thanks a lot for your question. Indeed, it is very painful and disheartening to
+see most of our leaders choosing silence in regards to this genocide and terror
+against innocent people! We call upon all of them to openly and unconditionally
+condemn this aggression and exercise all statesmanship rights in ending the
+suffering of the people of Palestine, Iraq and Lebanon!
 
 Our leaders must live up to the expectations of their peoples. They must do
 their best to protect and defend helpless people in Lebanon and Palestine!
@@ -952,6 +971,8 @@ Muslim community from another side? I am speaking about their stances regarding
 the war on Lebanon.
 
 \ANSWER
+
+\ANS_INTRO
 
 Thank you. I simply remind them and myself about the saying of the Prophet
 \hon{\PBUH}{\BODY}: “The Muslim is the brother of a Muslim; he should not fail

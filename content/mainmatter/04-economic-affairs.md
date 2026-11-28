@@ -192,6 +192,8 @@ the proof of that ruling?
 
 \ANSWER
 
+\ANS_INTRO
+
 As for your question, I would like to inform you that, to the best of my
 knowledge, there is no such a statement in the Ḥanafī School; thus, there is a
 consensus among scholars about the prohibition of selling or buying or drinking

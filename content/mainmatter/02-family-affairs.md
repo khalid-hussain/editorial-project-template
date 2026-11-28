@@ -460,6 +460,8 @@ me. This problem is making me miserable. Please help.
 
 \ANSWER
 
+\ANS_INTRO
+
 Thanks a lot for your kind question. Let me start with invoking the Almighty to
 grant you and your beloved husband strong faith. Truly, it is a very
 disheartening and unbecoming situation that a husband would try to prevent his
@@ -1189,6 +1191,7 @@ be clear about her social duties as a Muslim. _Jazākum Allah khayran_.
 \ANSWER
 
 \ANS_INTRO
+
 We shall congratulate our new sister in Islam and pray that Allah grant her strong īmān.
 
 As far as her relationship with her ex-husband is concerned, it becomes a normal

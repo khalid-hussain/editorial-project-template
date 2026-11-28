@@ -973,6 +973,8 @@ condition, no matter what?
 
 \ANSWER
 
+\ANS_INTRO
+
 May Allah accept as martyrs those who lost their lives, and may He grant those
 who survived His mercy and kindness. It is a very difficult moment and situation
 for all Muslims around the globe. We only say and repeat that we all belong to
@@ -1248,6 +1250,8 @@ furnish me with more information about it? Is it really as described?
 
 \ANSWER
 
+\ANS_INTRO
+
 As I said earlier, the Fund is one of the successful experiences for the
 management of Hajj.
 
@@ -1273,6 +1277,8 @@ Is it possible to withdraw money from the Fund while in Saudi Arabia?
 
 \ANSWER
 
+\ANS_INTRO
+
 Yes. It is possible to withdraw money from the Fund while in the Holy Land. In
 fact, the Fund advises pilgrims to avoid carrying cash with them; they can
 withdraw whatever amount they want while they are in the Holy Land.
@@ -1284,6 +1290,8 @@ withdraw whatever amount they want while they are in the Holy Land.
 How much does it cost to go for Hajj through Tabung Haji?
 
 \ANSWER
+
+\ANS_INTRO
 
 It is around RM\ 7000 to RM\ 9000, roughly USD\ 2000. This covers ticket,
 accommodation, meals and transportation in the Holy Land. The pilgrim doesn't
@@ -1298,6 +1306,8 @@ Is the Hajj Fund project based on the Sharīʿah?
 
 \ANSWER
 
+\ANS_INTRO
+
 Yes, it is fully based on Sharīʿah principles, namely on _wakālah_. All the
 Fund's investments must be according to the teachings of Islam and the rules
 that govern business in Islam. There is a Sharīʿah board that supervises all the
@@ -1311,6 +1321,8 @@ What are the roles played by NGOs as well as the Malaysian government in running
 the preparations for Hajj?
 
 \ANSWER
+
+\ANS_INTRO
 
 The Fund is partially under the Office of the Prime Minister and the Government
 of Malaysia. The structure is as follows: The minister in charge of religious
@@ -1327,6 +1339,8 @@ In your opinion, what is the benefit of generalising the Malaysian experience in
 Hajj? Will this be of any help to other countries?
 
 \ANSWER
+
+\ANS_INTRO
 
 There are so many benefits for that experience to be shared by other Muslims
 countries such as the discipline and systematic ways of performing Hajj, being
@@ -1354,6 +1368,8 @@ Why is the project so successful?
 
 \ANSWER
 
+\ANS_INTRO
+
 There are many factors behind its success, such as political and economic
 stability, discipline of the people, and respect for the rule of law in all
 aspects of life in Malaysia.
@@ -1371,6 +1387,8 @@ most reward from it?
 
 \ANSWER
 
+\ANS_INTRO
+
 There are many ways of preparing for the Hajj spiritually. In fact, one needs to
 prepare themself spiritually before going to the Holy Land. This preparation
 should start by having strong _īmān_ and sincerity, repenting to Allah, and
@@ -1384,6 +1402,8 @@ Are there any branches for the Pilgrims Hajj Fund in other cities besides the
 capital?
 
 \ANSWER
+
+\ANS_INTRO
 
 Yes, there is an office for the Fund in almost all big cities of Malaysia. The
 people do not need to deposit or deal with the office in Kuala Lumpur. It is a
@@ -1622,6 +1642,8 @@ biography reported, renounced Islam altogether.
 Could you please comment on this dimension?
 
 \ANSWER
+
+\ANS_INTRO
 
 Thank you for your kind comment, and indeed it was a great and wonderful journey
 for the Prophet \hon{\PBUH}{\BODY}. We should learn many things from this

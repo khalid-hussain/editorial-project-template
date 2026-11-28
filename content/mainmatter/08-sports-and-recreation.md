@@ -180,6 +180,8 @@ out for a few days’ vacation while adhering to the Islamic teachings?
 
 \ANSWER
 
+\ANS_INTRO
+
 In this regard, one should travel to any country in the world as long as he or
 she can adhere to the teachings of Islam. There is no prohibition of bringing
 the family to Western countries. There are many Muslim communities in these
