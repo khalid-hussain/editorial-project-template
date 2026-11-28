@@ -1,4 +1,8 @@
 
+::: {custom-style="PART TOPIC"}
+Part 7
+:::
+
 ::: {custom-style="MAIN TOPIC"}
 Women's Affairs
 :::
@@ -33,9 +37,7 @@ workforce, too? What should the Muslims in France do?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 Thank you very much for your question. Truly, it is very disheartening and
 disturbing to see what is happening to Muslims all over the world nowadays.
@@ -88,9 +90,7 @@ behind and the bosoms are properly covered with the dress I wear?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 Certainly, this is the required _ḥijāb_ in the view of the majority of Islamic
 schools of thought, as Allah said in the Qurʾān: “And tell the believing women
@@ -117,9 +117,7 @@ type of veil should one wear?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 Surely, you are right; the veil was not meant to attract the attention of men
 but, rather, to protect women as well as men. In other words, the veil is
@@ -158,9 +156,7 @@ Kindly support your answer with evidence.
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 Certainly, your wife must observe the _ḥijāb_ in the presence of her cousin, as
 he is not her _maḥram_. His psychological illness does not exempt her from this
@@ -189,9 +185,7 @@ that Allah helps me towards that step. Many thanks.
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 I implore Allah Almighty to strengthen your faith and guide you to the right
 path. _Ḥijāb_ is considered as a protection for a woman against evils and
@@ -220,9 +214,7 @@ To what extent should a Muslim woman wear makeup/cosmetics?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 A Muslim woman is allowed to wear makeup that does not attract strangers. This
 is in light of the legal maxim that they means leading to evil should be
@@ -246,9 +238,7 @@ alternative does a woman have if she cannot find water to perform ghusl?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 Surely, it is forbidden for a woman to wear artificial hair. In Islam it is
 regarded as a form of cheating, and cheating is forbidden. The Prophet
@@ -285,9 +275,7 @@ face in a beauty parlor?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 The beautification of the face or any part of the body should be based on the
 following conditions:
@@ -337,9 +325,7 @@ also been granted the same scholarship.
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 If I understand your situation correctly, I would not recommend you to think
 about traveling alone and staying for few months without a _maḥram_. However, you
@@ -366,9 +352,7 @@ Can a woman go for _Hajj_ or _ʿumrah_ for the second time without a _maḥram_?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 A woman is highly recommended to go for Hajj or _ʿumrah_ with a _maḥram_ or
 husband if she is married. However, in the absence of _maḥram_ or husband she
@@ -401,9 +385,7 @@ accept that clause, and can you comment on the above?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 As far as polygamy is concerned, Islam allows it in certain cases and with
 certain conditions that are mainly based on justice and the ability of the man
@@ -437,9 +419,7 @@ state? Thanks, and best regards.
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 I am of the opinion that a woman’s _diyyah_ is equal to that of a man because the
 Holy Qurʾān doesn’t differentiate between the two genders in terms of _diyyah_.

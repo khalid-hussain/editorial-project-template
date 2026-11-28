@@ -1,4 +1,8 @@
 
+::: {custom-style="PART TOPIC"}
+Part 10
+:::
+
 ::: {custom-style="MAIN TOPIC"}
 Political Affairs
 :::
@@ -28,9 +32,7 @@ _Jazāk Allahu khayran_.
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 Thank you very much, and I confirm that I share a similar feeling to that of
 your kind self. The Palestinians and Muslims all over the world have to find
@@ -75,9 +77,7 @@ to our Palestinian brothers over the enemies of Allah.
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 Thank you. For sure, what is happening now has its very long history, and the
 Holy Prophet \hon{\PBUH}{\BODY} did predict it. He said that this occupation is
@@ -116,9 +116,7 @@ for many Muslims. Could you please clarify this issue? Thank you in advance.
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 I do believe that Muslims are allowed to use all types of weapons in order to
 insert the fear in the hearts of their enemies, especially those who are killing
@@ -162,9 +160,7 @@ What’s your stance and answer?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 Thank you so much, and you are very right when you said this issue is a
 controversial from the beginning till now. However, I shall point to you that
@@ -356,9 +352,7 @@ Muslims---all over the world---serve the Palestinian issue?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 Thank you for your kind question.
 
@@ -394,9 +388,7 @@ Palestinians?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 Thank you. Everybody should do his or her level best in this just and very fair
 cause, through donations and participation in exhibitions and speaking up about
@@ -646,9 +638,7 @@ imported from the US. Should I boycott it or keep using it?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 May Allah grant you good health. As far as imported insulin from the US is
 concerned, you should not boycott it at all; you have to keep using it for the
@@ -684,9 +674,7 @@ something.
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 Thank you. It is my belief that strategic and comprehensive approaches would
 always be most vital and productive. Therefore, it is an obligation upon Muslim
@@ -812,10 +800,7 @@ but they think that doing so will help the US establish democracy in Iraq?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 Islam is the most peaceful religion in the world. It calls upon its followers to
 uphold peace and security. It forbids killing non-combatants---including women,
@@ -849,9 +834,7 @@ in Palestine, Iraq, etc., through the Internet.
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 Thanks for your question. Muslims have to introduce and present Palestinian
 issues to the whole world through the Internet. They have to show the atrocities
@@ -888,9 +871,7 @@ killing or capturing Iraqis?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 Thanks for your interesting question. I shall pray to Allah Almighty to protect
 our Iraqi brothers and sisters, I shall also pray to Him to put an end to the
@@ -1006,9 +987,7 @@ today?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 Thanks. It is the hope of every sincere Muslim to see scholars uniting and
 fostering unity among the Muslims. I take this opportunity to let you know that
@@ -1038,9 +1017,7 @@ you.
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 Muslims are enjoined by Islam to take a positive part in any process or
 consultation leading to the election of the leaders for the communities. They
@@ -1085,10 +1062,7 @@ According to Islam, is it allowed for women to run for political offices?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 Thanks a lot for your question. Islam stands for acquisition of the necessary
 qualifications for leadership, whether political or in some other arena. It

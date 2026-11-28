@@ -1,4 +1,8 @@
 
+::: {custom-style="PART TOPIC"}
+Part 9
+:::
+
 ::: {custom-style="MAIN TOPIC"}
 Judicial Affairs
 :::
@@ -18,8 +22,7 @@ recruiting problems, they issue a new _fatwa_ to help their cause.
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His Messenger.
+\ANS_INTRO
 
 _Fatwa_ means to give accurate information about the legal ruling regarding an
 issue. A scholar who has achieved the requirements of issuing _fatwa_ should do
@@ -43,9 +46,7 @@ thought?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 The schools of thought being the interpretations of the scholars of the meanings
 of the Sharīʿah texts, one should have respect for all schools of thought, and
@@ -76,9 +77,7 @@ refuted?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 Thank you for your question. Truly, Islam nowadays is deeply misunderstood by
 many non-Muslims as well as by Muslims due to their improper understanding of
@@ -112,9 +111,7 @@ Does Islam call for killing the other?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 Surely, Islam does not call for killing and taking the life of any innocent
 human being. Killing an innocent person is regarded as a major sin. Accordingly,
@@ -149,9 +146,7 @@ life, while in his heart he still accepts Islam?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 Yes, he/she is allowed to do this based on Allah’s statement, “Whoever
 disbelieves in Allah after their belief---not those who are forced while their

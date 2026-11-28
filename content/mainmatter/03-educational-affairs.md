@@ -1,4 +1,8 @@
 
+::: {custom-style="PART TOPIC"}
+Part 3
+:::
+
 ::: {custom-style="MAIN TOPIC"}
 Educational Affairs
 :::
@@ -29,8 +33,7 @@ thankful. _Jazākum Allah khayran_.
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His Messenger.
+\ANS_INTRO
 
 Thank you and may Allah grant you more knowledge. You were very right regarding
 what you told your classmate. However, you should differentiate between writing
@@ -74,8 +77,7 @@ Could you please shed some light on this topic? Thank you.
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His Messenger.
+\ANS_INTRO
 
 Thanks a lot for this interesting question. I would like to congratulate you for
 starting to read the Holy Qurʾān, May Allah, the Almighty, give more knowledge
@@ -117,8 +119,7 @@ the Qurʾān are easily accessible. Should one have _wuḍūʾ_ to listen to the
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His Messenger.
+\ANS_INTRO
 
 Thank you. Surely, you get reward for listening to the Qurʾān, and you get more
 reward for reading it and spreading its teachings. It is recommended to be in a
@@ -140,9 +141,7 @@ books?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 Thanks. There is nothing wrong in doing so as long as you are able to get the
 correct and authentic versions.
@@ -163,8 +162,7 @@ though it contains Qurʾānic verses?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His Messenger.
+\ANS_INTRO
 
 Thank you very much for your question. There is no harm or prohibition in
 deleting the audio content that contains Qurʾānic verses for the sake of
@@ -192,8 +190,7 @@ contradict science?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His Messenger.
+\ANS_INTRO
 
 I thank the questioner and pray to Allah to guide all of us and strengthen our
 _īmān_. It is known that there are two types of revelation: the first one is
@@ -259,8 +256,7 @@ Is there a need for internet-based learning in the near future?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His Messenger.
+\ANS_INTRO
 
 Thanks for your question. Indeed, it is an obligation upon Muslims nowadays to
 contribute and develop more internet-based learning for the propagation of the
@@ -287,8 +283,7 @@ towards his teacher if he is being mistreated?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His Messenger.
+\ANS_INTRO
 
 The relationship between teacher and student should be based on mutual love and
 respect. A teacher should treat his students like his own sons, and the student
@@ -326,8 +321,7 @@ or where?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His Messenger.
+\ANS_INTRO
 
 Islam does not allow hitting a child or a person on his or her face at all. It
 is prohibited to hit anybody on the face no matter what the crime of the person,
@@ -365,8 +359,7 @@ near my home. Is there any problem with that? Thanks.
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His Messenger.
+\ANS_INTRO
 
 There is no problem in your daughter studying in a Christian school so long as
 you make sure that she doesn’t go astray and you pay special care to her morals.
@@ -396,8 +389,7 @@ be so kind to answer my questions. Thank you!
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His Messenger.
+\ANS_INTRO
 
 Thanks a lot for your question. Freedom of expression is granted in Islam as
 long as it doesn’t go beyond its teachings to a blasphemous statement. This
@@ -453,8 +445,7 @@ America_, the author Daniel Pipes claims:
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His Messenger.
+\ANS_INTRO
 
 I do believe that all these statements and conclusions are very subjective and
 historically baseless. Hence, it is common knowledge of all honest and just
@@ -504,8 +495,7 @@ that my money actually got there?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His Messenger.
+\ANS_INTRO
 
 Thank you, and may Allah reward you for this noble, good intention. However, I
 shall appeal to you to concentrate on your studies for the time being. By the

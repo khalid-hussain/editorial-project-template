@@ -1,4 +1,8 @@
 
+::: {custom-style="PART TOPIC"}
+Part 1
+:::
+
 ::: {custom-style="MAIN TOPIC"}
 Spiritual Affairs
 :::
@@ -18,9 +22,7 @@ deeds?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 Islam stands for good morals and behaviour. It calls upon its followers to avoid
 any deeds and actions that lead to evil. However, while thinking of engaging in
@@ -58,8 +60,7 @@ understand enough to get some benefit.
 
 \ANSWER
 
-In the Name of Allah, the Most Gracious, the Most Merciful.
-All praise is due to Allah, and may peace and blessings be upon His Messenger.
+\ANS_INTRO
 
 The purification of the self (_tazkīyat al-nafs_) is among the noblest objectives
 of Islam, as it seeks to cultivate sincerity, strengthen faith, refine
@@ -123,8 +124,7 @@ resolve my situation for good.
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His Messenger.
+\ANS_INTRO
 
 Thank you and may Allah grant you a chance to change from the state you
 mentioned.
@@ -162,9 +162,7 @@ and get on with the rest of my life? Hope you can help _inshāʾ Allah_!
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 May Allah forgive you and accept your repentance to Him. I am glad to know that
 you have regretted what you did in the past. You have to make sure that you
@@ -186,9 +184,7 @@ should he discard it? Thank you.
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 May Allah accept your beloved husband’s repentance to Him. However, it is an
 obligation upon him to clear himself from the watch he gained from gambling
@@ -217,8 +213,7 @@ should I advise her?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful. All praise and thanks are
-due to Allah, and peace and blessings be upon His Messenger.
+\ANS_INTRO
 
 May Allah grant her more strength and strong _īmān_. Do continue to convince her
 that the Prophet \hon{\PBUH}{\BODY} is reported to have said: “Whoever repents
@@ -256,8 +251,7 @@ changed the channel immediately. Is my oath valid or not?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His Messenger.
+\ANS_INTRO
 
 May Allah strengthen your _īmān_ (faith). Islam stands for moral and good
 behavior. It calls upon Muslims to lower their gaze and guard their modesty, as
@@ -303,14 +297,13 @@ of stuff like that; would one be held to account for it as a bad deed?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His Messenger.
+\ANS_INTRO
 
 Islam stands for good moral and behavior; it call upon its followers to avoid
 any deeds and actions leading to evil. However, while thinking of having illegal
 sex with someone is bad thinking, it is not sinful unless it ends in leading one
 to commit the sin. In other words, if you refrain from carrying out that bad
-thinking, you would be rewarded, as stated by the Prophet \hon{\PBUH}{\BODY}
+thinking, you would be rewarded, as stated by the Prophet \hon{\PBUH}{\BODY} ,
 “Whoever thinks about doing a bad deed, but doesn’t do it, would be rewarded.”
 
 In this context, you should try your best to avoid such bad thinking, which
@@ -343,9 +336,7 @@ ablution naked?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 Thanks. There is no prohibition of making ablution without covering the knees as
 long as there is no stranger with you, meaning, one has to cover the _ʿawrah_ when
@@ -370,8 +361,7 @@ recitation, etc. What should I do to get rid of this severe _waswasah_?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His Messenger.
+\ANS_INTRO
 
 I pray to Allah to give you good health and longevity. As far as _waswasah_ is
 concerned, you just need to base on the numbers of _rakʿahs_ you are certain of.
@@ -399,8 +389,7 @@ and false stories. Can we pray behind him? What shall we do?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His Messenger.
+\ANS_INTRO
 
 Good imams are expected to have wide knowledge of the _hadiths_ that they
 discuss. However, there is no harm in mentioning a weak _hadith_ that doesn’t
@@ -442,8 +431,7 @@ other suggestion to solve this problem.
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His Messenger.
+\ANS_INTRO
 
 Try to do your best and make sure that you perform the prayer on time. However,
 if the rules of the college don’t allow you to take time for prayer, or if
@@ -459,21 +447,19 @@ Allah Almighty knows best.
 \QUESTION{13}{13}{1}{Submitted by Reem on Sep 14, 2004}
 
 I just want to ask that if I miss a prayer because I was asleep, and then I
-remember it but I am still in bed, does the hadith about praying when you
+remember it but I am still in bed, does the _hadith_ about praying when you
 remember mean that I have to get up instantly, or can I pray after I completely
 wake up?
 
 My other question is when I pray what I have missed because of sleeping or
-forgetting, do I pray with the intention of qaḍāʾ? Thank you very much.
+forgetting, do I pray with the intention of _qaḍāʾ_? Thank you very much.
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 Surely, when you missed a prayer because of being asleep, you have to get up
-instantly and perform it. That’s the meaning of the hadith you referred to. Do
+instantly and perform it. That’s the meaning of the _hadith_ you referred to. Do
 not let Shayṭān play with you by pushing you to delay your prayers. You never
 know if you will wake up from that sleep again if you postpone your prayer. May
 Allah give you strength and guide you always.
@@ -496,10 +482,7 @@ have such option while traveling. Please advise.
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 Thank you and may Allah grant you success in your work. Islam does allow the
 traveler to combine Ẓuhr with ʿAṣr or Maghrib with ʿIshāʾ. It also allows the
@@ -542,9 +525,7 @@ woman only?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 May Allah accept all your prayers. Islam doesn’t prohibit a woman to pray with a
 non-_maḥram_ at all so long as the prayer is taking place in an open area.
@@ -566,9 +547,7 @@ example, if the sunrise is at 6:00 am, then till what time can I pray Fajr?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 As for how many minutes one should stop prayer, I would say that this depends on
 the type of prayer. If you are praying an obligatory prayer such as Fajr, you
@@ -580,7 +559,7 @@ hadith in which the Prophet \hon{\PBUH}{\BODY} says: “Whoever sleeps through o
 forgets a prayer should perform it whenever they wake up or remember it.”
 
 As for voluntary prayers, one should avoid the prohibited times stated in the
-hadith.
+_hadith_.
 
 Allah Almighty knows best.
 
@@ -590,18 +569,15 @@ Allah Almighty knows best.
 
 \QUESTION{17}{17}{1}{Submitted by Ahlam on Mar 29, 2004}
 
-_As-Salāmu ʿalaykum_,
-
-I would like to know if a woman during the prayer must open her legs wide, like
-a man, in order not to leave space between her and the one beside her, or is it
-sufficient to put her shoulder next to the shoulder of the other. _Jazākum Allah
-khayran_!
+_As-Salāmu ʿalaykum_, I would like to know if a woman during the prayer must
+open her legs wide, like a man, in order not to leave space between her and the
+one beside her, or is it sufficient to put her shoulder next to the shoulder of
+the other. _Jazākum Allah khayran_!
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
+
 It is not necessary to do that at all. What you need is to close the space as
 much as you can.
 
@@ -618,8 +594,7 @@ to cover the head in prayer. This is of course for men.
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His Messenger.
+\ANS_INTRO
 
 As far as the man’s _ʿawrah_ in prayer is concerned, the head is not included at
 all. Therefore, covering it is not obligatory (_wājib_); it is just a recommended
@@ -636,8 +611,7 @@ _namāz_ be accepted?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful. All praise and thanks are
-due to Allah, and peace and blessings be upon His Messenger.
+\ANS_INTRO
 
 The Prophet \hon{\PBUH}{\BODY} is reported to have stated that perfume is one of
 the things he likes in this life, and he would use perfumes all the time. He
@@ -665,8 +639,7 @@ _qunūt_?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His Messenger.
+\ANS_INTRO
 
 _Qunūt_ refers to a special supplication that Muslims are supposed to do whenever
 they face hardships and difficult situations such as what is happening to them
@@ -693,8 +666,7 @@ to offer _janāzah_ prayer for a dead person who didn’t pray while he was aliv
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His Messenger.
+\ANS_INTRO
 
 _Janāzah_ prayer is meant for Muslims only. This means that if the person who
 has passed away was a Muslim, but he/she was not regular in performing prayers,
@@ -722,8 +694,7 @@ _ṣalāt al-ghāʾib_, and if yes, can she do that alone? Many thanks.
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful. All praise and thanks are
-due to Allah, and peace and blessings be upon His Messenger.
+\ANS_INTRO
 
 The majority of Muslim scholars allow _ṣalāt al-ghāʾib_ or funeral prayer
 performed in absentia. All genders can perform it in congregation or
@@ -750,8 +721,7 @@ Islam? _Jazākum Allah khayran_.
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His Messenger.
+\ANS_INTRO
 
 What is called _ṣalāt al-ḥājah_ is a controversial issue among Muslim scholars.
 The majority of verifiers of _hadith_ classify the _hadiths_ narrated in this regard
@@ -790,9 +760,7 @@ I feel that I am very lazy to perform prayers. What should I do?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 May Allah bless you and grant you strong _īmān_. Surely, you should bear in mind
 that what happened to your beloved daughter is a great test to your _īmān_.
@@ -823,10 +791,7 @@ Would you please clarify what do you mean by change?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 Thank you. I mean the improvement of our behaviour in terms of our relationship
 with God and human beings in general.
@@ -846,10 +811,7 @@ What kind of change do Muslims need today?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 Thank you. Indeed, there are so many changes Muslims have to embark on today.
 The image and status of Muslims are very disheartening and unbecoming.
@@ -887,10 +849,7 @@ Why change at this specific time?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 Thank you very much. Indeed, change is always needed, but it becomes more needed
 in the holy month of Ramaḍān. In this month, Muslims have a chance to be
@@ -923,10 +882,7 @@ training?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 Thank you. Truly, life is a struggle between bad and good. Forgetfulness is an
 essential part of human beings. We quickly forget, and we can easily be misled
@@ -955,10 +911,7 @@ change us for the better?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 Thank you. Ramaḍān is a great and wonderful month that strengthens our
 compassion, patience, tolerance, communication, togetherness, and unity.
@@ -991,10 +944,7 @@ should I do?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 You shouldn't break your fast because you forgot and ate the sweet while
 fasting. You could have continued your fasting as the Prophet \hon{\PBUH}{\BODY}
@@ -1056,15 +1006,14 @@ up for the days I missed before last year? _Jazākum Allah khayran_.
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
+\ANS_INTRO
 
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger. May Allah accept your fast and grant your newborn baby longevity and
-good luck, Amen. As for those days that you couldn't make up due to the reasons
-you have mentioned, you should try to do them as soon as possible, as is stated
-in the Glorious Qurʾān: "But whoever is ill or on a journey, then ˹let them
-fast˺ an equal number of days after Ramaḍān" (Al-Baqarah, 2:185). You shouldn't
-be worried about being late in making up for these days.
+May Allah accept your fast and grant your newborn baby longevity and good luck,
+Amen. As for those days that you couldn't make up due to the reasons you have
+mentioned, you should try to do them as soon as possible, as is stated in the
+Glorious Qurʾān: "But whoever is ill or on a journey, then ˹let them fast˺ an
+equal number of days after Ramaḍān" (Al-Baqarah, 2:185). You shouldn't be
+worried about being late in making up for these days.
 
 Allah Almighty knows best.
 
@@ -1081,10 +1030,7 @@ still counted if you still have days to make up from Ramaḍān?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 Fasting the day of ʿArafah for non-pilgrims is strongly recommended in Islam, as
 stated by the Prophet \hon{\PBUH}{\BODY}. However, the priority should be given
@@ -1120,10 +1066,7 @@ Allah Almighty knows best.
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 It is so great to hear this scientific conclusion about the effect of fasting on
 health. It is one of the proofs that the Prophet of Islam \hon{\PBUH}{\BODY} was
@@ -1152,10 +1095,7 @@ those innocent people or not. Is such a behavior accepted in our religion?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 In fact, there is no specific time to show solidarity with our Iraqi brethren.
 One can fast at any time and pray for them. This is due to the fact that the
@@ -1203,10 +1143,7 @@ successfully complete their study.
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 Thanks for your question. The obligation of paying _zakat_ on study allowances
 depends on the fulfillment of all requirements. It must reach the _niṣāb_, one
@@ -1237,10 +1174,7 @@ work too?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 There is no harm in you undertaking any legal and lawful work in order for you
 to earn some money to settle your debts. All Muslims, males as well as females,
@@ -1273,10 +1207,7 @@ experience in hajj? What are the distinctive features of such an experience?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 Thank you. Certainly, Malaysia has developed a very unique and comprehensive
 system for the management of Hajj. The whole thing starts from the day that a
@@ -1474,10 +1405,7 @@ and other _nawāfil_ prayers at Muzdalifah and Minā?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 There is no harm in praying _witr_, _tahajjud_, and other supererogatory prayers
 at Muzdalifah and Minā, but it is strongly recommended to focus on making many
@@ -1500,10 +1428,7 @@ Miʿrāj? Please explain in detail?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-
-All praise and thanks are due to Allah, and peace and blessings be upon
-His Messenger.
+\ANS_INTRO
 
 Thanks for your question. There is a discussion among scholars about this issue;
 some believe that the Prophet \hon{\PBUH}{\BODY} saw Allah that Night. Others
@@ -1536,10 +1461,7 @@ When Mohammed went to heaven, was it in his body, or did he go in a dream?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 Thank you. There is no doubt that the Prophet \hon{\PBUH}{\BODY} went on the
 journey physically and spiritually. He went with his full body, not in a dream
@@ -1565,10 +1487,7 @@ Did Prophet Muhammad meet the Mahdī when he went to heaven?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 Thank you. Surely, the Prophet \hon{\PBUH}{\BODY} didn't meet the Mahdī at all.
 
@@ -1594,10 +1513,7 @@ in this modern world?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 Isrāʾ means to travel at night; thus, the holy Prophet \hon{\PBUH}{\BODY}
 traveled at night with the angel of Allah from Makkah, specifically from a house
@@ -1656,10 +1572,7 @@ event are transmitted through weak _hadiths_?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 No doubt, this event is unique and very important, and we all need to be
 reminded about it whenever its date arrives. Not only that, but we also need to
@@ -1745,10 +1658,7 @@ Did the Prophet pray before reaching Al-Aqṣā Mosque?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 Thanks for your question. For sure, there is no strong evidence which indicates
 that prayers (in the shape known nowadays; i.e., five daily prayers performed at
@@ -1770,10 +1680,7 @@ significance behind this?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 Thank you for your question. Surely, it was the will of the Divine order to make
 the ascension (Miʿrāj) from Jerusalem, not from Makkah, as it was also the same
@@ -1810,10 +1717,7 @@ Could you please answer the following questions in brief?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 Thank you. The date or day of Miʿrāj is not definitive. However, it is commonly
 known that it took place on the same night as the Isrāʾ. In other words, upon
@@ -1852,10 +1756,7 @@ that we Muslims should realise?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 Thank you. As I said earlier there are so many meanings and significances in
 Isrāʾ as well as in Miʿrāj such as the unity among the Abrahamic faith and
@@ -1893,10 +1794,7 @@ time for posing such test. Could you please shed some light on this wisdom?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 Thank you for your kind question. Surely, it was a test and a trial for people
 in order to know those who sincerely believed in the message of the Prophet
@@ -1934,10 +1832,7 @@ Why do you think Isrāʾ took place at this time of the year?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 Thank you. Isrāʾ took place at this time of the year according to the authentic
 sources of Islamic history, which confirm that Isrāʾ took place in this month on
@@ -1963,10 +1858,7 @@ khayran_.
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 Thank you very much. You are right that there are disagreements among scholars
 about this issue. I do believe that you need to spend this night supplicating
@@ -1996,10 +1888,7 @@ Miʿrāj). What's your comment on this?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 Thank you for your question. There is no doubt that Sheikh Muḥammad ʿAlawī
 al-Mālikī is a great Muslim scholar and devoted to the religion. But
@@ -2055,10 +1944,7 @@ can celebrate such occasion bearing in mind the status quo of the Muslim world?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 Thank you very much. It is very unfortunate that this marvelous occasion is
 coming at the time when Al-Masjid Al-Aqṣā is under the unjust occupation. Our
@@ -2089,10 +1975,7 @@ today's world on all tracks?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 Thank you. Muslims should always set examples to others in their working hard,
 discipline, courage, compassion, cooperation, and contribution to the well-being
@@ -2118,10 +2001,7 @@ status? Thanks.
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 Thank you. The current political and economic situations of Muslims are
 disheartening and very difficult. Certainly, we are experiencing a similar
@@ -2157,10 +2037,7 @@ institution devoted to the unity of the Ummah? Thanks in advance.
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 Thank you for your kind question. Truly, there is a difference among the
 Companions and consequently among scholars whether the Prophet
@@ -2214,10 +2091,7 @@ wiping the face after making _duʿāʾ_ a _bidʿah_ too? _Jazākum Allah khayran
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 This statement could be considered as a _bidʿah_, but a good innovation (_bidʿah
 ḥasanah_). This is due to its good meaning. We have many good innovations.
@@ -2237,10 +2111,7 @@ does Islam say about that?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 ʿAzrāʾīl stands for the name of the angel who is in charge of taking the life.
 The Prophet \hon{\PBUH}{\BODY} confirmed that this angel is one of the angels of
@@ -2283,10 +2154,7 @@ we mean!
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 I have gone through all the verses mentioned in the question. It seems that our
 beloved brother is trying to say that Prophet Muhammad \hon{\PBUH}{\BODY} was

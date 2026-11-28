@@ -175,6 +175,14 @@ Answer
 :::
 }
 
+\define{\ANS_INTRO}{
+::: {custom-style="ans-intro"}
+In the Name of Allah, Most Gracious, Most Merciful.\
+All praise and thanks are due to Allah, and peace\
+and blessings be upon His Messenger.
+:::
+}
+
 \define{\SC{term}}{[\term]{.smallcaps}}
 
 \mode{standard}{cpp}

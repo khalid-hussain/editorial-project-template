@@ -1,4 +1,8 @@
 
+::: {custom-style="PART TOPIC"}
+Part 8
+:::
+
 ::: {custom-style="MAIN TOPIC"}
 Sports and Recreation
 :::
@@ -16,9 +20,7 @@ diverse backgrounds together?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 Surely, a Muslim youth camp is one of the ways of bringing Muslims from
 different backgrounds together.
@@ -59,9 +61,7 @@ this?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 Thank you. It is strongly recommended in Islam that the parents should spend
 some of their time with their beloved children especially during the summer.
@@ -92,9 +92,7 @@ avoid temptation (_fitnah_). It’s undoubtedly getting harder as summer arrives
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 Thank you. As we all know, _fitnah_ is rampant everywhere these days; therefore,
 the best way of avoiding it is to get married as soon as possible.
@@ -144,9 +142,7 @@ you think about this issue?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 Thank you. It doesn’t seem practical or easy nowadays to have special beaches
 for brothers and sisters, especially in non-Muslim countries. Therefore, Muslims
@@ -221,9 +217,7 @@ Thanks.
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 Thanks, brother Funsho. As for _daʿwah_ activities I recommend that you, as well
 as other Muslim youth in the West, keep in mind the following:
@@ -244,7 +238,7 @@ as other Muslim youth in the West, keep in mind the following:
 
 3.  Be keen to recite the Qurʾān from time to time and enhance your good
     relationship with it. Try to memorise a few extra verses and get to know new
-    Prophetic hadiths. The Prophet \hon{\PBUH}{\BODY} used to pray to Allah to
+    Prophetic _hadiths_. The Prophet \hon{\PBUH}{\BODY} used to pray to Allah to
     make the Qurʾān like a spring for his heart and to make it the source for
     solutions to his problems and difficulties. Try to do the same thing, so
     specify some of your time for reading and learning its meanings.
@@ -272,9 +266,7 @@ the youth these days?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 Thanks for this important question. Surely, the youth nowadays need a lot of
 things. This is due to the challenges and opportunities of this century. I
@@ -332,9 +324,7 @@ should I do about my seven-month-old daughter?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 Thank you. The _hadith_ you referred to in your question is an authentic one.
 All Muslims (including girls) are strongly recommended to learn swimming, riding
@@ -383,9 +373,7 @@ Can I play games like pool, chess, or any other PC game?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 Islam stands for the permissibility of games with the following guidelines:
 

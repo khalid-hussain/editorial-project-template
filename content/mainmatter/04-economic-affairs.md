@@ -1,4 +1,8 @@
 
+::: {custom-style="PART TOPIC"}
+Part 4
+:::
+
 ::: {custom-style="MAIN TOPIC"}
 Economic Affairs
 :::
@@ -15,8 +19,7 @@ _As-Salāmu ʿalaykum_, Can a Muslim work for a non-Muslim police force?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His Messenger.
+\ANS_INTRO
 
 There is no harm if a Muslim works for a non-Muslim police force for the sake of
 protecting the country and the nation. He should try his best to promote Islam
@@ -48,8 +51,7 @@ lose their jobs. _Jazākum Allah khayran_.
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His Messenger.
+\ANS_INTRO
 
 May Allah bless you and grant you better chances and opportunities! I do
 congratulate you for turning down that offer after realising its consequences.
@@ -77,8 +79,7 @@ _halal_?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His Messenger.
+\ANS_INTRO
 
 The basic ruling for actuarial work is that it is _halal_ because it is equal to
 any technical work in a company. It is a very normal job. However, I shall
@@ -99,8 +100,7 @@ company?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His Messenger.
+\ANS_INTRO
 
 Muslims are ordered by Islam to work and look for _halal_ income. Therefore, there
 is no harm in working in the said field. Nowadays, Muslims are strongly
@@ -124,8 +124,7 @@ and I need to work. Is this job _halal_ or _haram_? Please I need the answer!
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His Messenger.
+\ANS_INTRO
 
 For the sake of offering medical or health treatment to those people who are in
 need of that, it is _halal_ in Islam to see them without clothes if taking off
@@ -161,8 +160,7 @@ minority?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His Messenger.
+\ANS_INTRO
 
 May Allah help you and guide all of us. Islam prohibits a Muslim from selling
 wine or drinking it. If he or she sells it, they are committing a sin as clearly
@@ -229,8 +227,7 @@ Are there any circumstances when _ribā_ is _halal_?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His Messenger.
+\ANS_INTRO
 
 As far as Islam is concerned, _ribā_ is not _halal_ at all. It is considered a
 heinous sin that Allah has clearly and explicitly prohibited. It is not allowed
@@ -271,8 +268,7 @@ massaging guests to promote their flight services. Can you please advise?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His Messenger.
+\ANS_INTRO
 
 Thank you for your question. Islam stands for cooperation and communication with
 others. It also calls upon all Muslims to mix with others in order to introduce

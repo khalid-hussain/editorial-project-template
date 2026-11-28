@@ -1,4 +1,8 @@
 
+::: {custom-style="PART TOPIC"}
+Part 6
+:::
+
 ::: {custom-style="MAIN TOPIC"}
 Health Issues
 :::
@@ -24,9 +28,7 @@ situation? _Jazākum Allah khayran_.
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 Dear brother, Thank you for your question and may Allah bless you. You should
 just order the vegetarian dishes and avoid non-_halal_ chicken and beef.
@@ -47,9 +49,7 @@ requires? Your reply is highly appreciated. Regards!
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 As for food that you have eaten without knowing that it was not _halal_, you
 should not be worried about it. Almighty Allah will forgive you this mistake and
@@ -70,9 +70,7 @@ Can we buy the bread in the supermarkets?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 As far as the bread is concerned, it is alright to buy it from the supermarkets
 in Europe. There is nothing wrong in that _inshāʾ Allah_. As for the issue of
@@ -95,9 +93,7 @@ person pronouncing _bismillah_ _halal_ or not? Thanks.
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 It is _halal_ to eat any chicken with the _halal_ label on the cover, unless one
 finds out that the statement is not true and is, in fact, false. As for chickens
@@ -117,9 +113,7 @@ processed, will it be permissible?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 As far as softening the heels is concerned, it is permissible to use the said
 cream. Uric acid is regarded as impurity, but for the sake of medical treatment,
@@ -136,9 +130,7 @@ such as donuts, or not? Thanks.
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger. A
+\ANS_INTRO A
 
 A Muslim should avoid items cooked in oil made from lard. Islam forbids pork and
 lard, as clearly stated in verses 2:172, 5:3, 6:145, 16:115. For example: “He
@@ -171,9 +163,7 @@ _halal_ for me, when I’m interacting with the rest of the population, to just 
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 A Muslim should do their best to locate where lawful food is served. Therefore,
 you should try your best to find _halal_ food. And in the same vein, you should
@@ -195,9 +185,7 @@ neighbors during the days of their festivals?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 It is allowed to eat the food of the People of the Book as long as that food is
 not prohibited for us Muslims. If the food presented to us by the People of the
@@ -226,9 +214,7 @@ their invitation?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 Thank you. It is permissible to invite a Hindu family for a dinner and you are
 also allowed to accept their invitation. Certainly, you should try your best to

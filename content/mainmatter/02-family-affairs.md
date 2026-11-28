@@ -1,4 +1,8 @@
 
+::: {custom-style="PART TOPIC"}
+Part 2
+:::
+
 ::: {custom-style="MAIN TOPIC"}
 Family Affairs
 :::
@@ -18,8 +22,7 @@ bounds of the Qurʾān and the Sunnah? Please advise. Thanks.
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His Messenger.
+\ANS_INTRO
 
 May Allah help you and your fiancé to materialise your marriage as soon as
 possible.
@@ -44,8 +47,7 @@ this considered seclusion (_khalwah_), so a third party must be present?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His Messenger.
+\ANS_INTRO
 
 There is no harm for the engaged couple to communicate with each other via
 e-mail as long as the content of the communication doesn’t go against the
@@ -71,10 +73,7 @@ a good job.
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 I shall just pray to Allah the Almighty to help you find the Arab girl you are
 looking for. Allah Almighty knows best.
@@ -88,8 +87,8 @@ is getting married, will the marriage become invalid?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His Messenger.
+\ANS_INTRO
+
 I pray to Allah that He facilitates marriage for those who seek it.
 
 As far as the dowry is concerned, it should be coming from the man’s side. It is
@@ -129,8 +128,7 @@ Islam?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His Messenger.
+\ANS_INTRO
 
 The majority of Islamic schools of jurisprudence consider a _walī_ as a
 pre-condition for a legal marriage, while Ḥanafīs consider a _walī_ as a
@@ -177,8 +175,7 @@ in Islam, and how much time and how much money are permissible?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His Messenger.
+\ANS_INTRO
 
 It is good to please one’s parents and avoid their anger. In this regard, you
 should try to advise them in a proper manner and help them to understand that
@@ -222,8 +219,7 @@ today. Could you please help? _Jazākum Allah khayran_!
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His Messenger.
+\ANS_INTRO
 
 If you can ensure that the sites are not going to be used for dating, then there
 should be no problem with having them. However, I doubt the ability to do so.
@@ -298,8 +294,7 @@ My questions are:
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His Messenger.
+\ANS_INTRO
 
 May Allah the Almighty accept your repentance and forgive you for your sin.
 _Āmīn_.
@@ -371,8 +366,7 @@ masturbate while thinking of my wife?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His Messenger.
+\ANS_INTRO
 
 May Allah help you and ease your situation in order for you to live with your
 wife. In the first place, I earnestly advise you to try your best and to strive
@@ -406,17 +400,14 @@ fine. We have a feeling that we are doing something wrong. Please help.
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 Islam stands for good morality and excellent behavior. It does not allow its
 followers to use bad language regardless of the situation. I shall appeal to you
 to try to replace all bad words with good and wonderful words, especially while
 enjoying the grace of Allah, Who enabled both of you to undertake this activity
 legally. I am certain that you and your beloved wife are capable of doing so.
-May Allah bless and guide you. Please remember the hadith of the Prophet
+May Allah bless and guide you. Please remember the _hadith_ of the Prophet
 \hon{\PBUH}{\BODY}: “A believer is neither a slanderer, nor a curser, nor
 obscene, nor foul-mouthed.”
 
@@ -431,8 +422,7 @@ sex] allowed in Islam? My intention is to know the legality, not to make fun.
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His Messenger.
+\ANS_INTRO
 
 Islam stands for proper and natural relations between the two couples.
 Therefore, all marital relations should not contradict the nature of the proper
@@ -524,8 +514,7 @@ second in order among them. How grave is this act?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His Messenger.
+\ANS_INTRO
 
 Yes, it is permissible for you to get married before your brothers and sisters
 if you wish to do so. Your marriage doesn’t depend on their marriage. However,
@@ -560,8 +549,7 @@ the US but also in terms of Islam.
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His Messenger.
+\ANS_INTRO
 
 Thank you for your kind question. And I shall congratulate you for learning many
 things about Islam. Surely, Islam opposes any attempt to force people to convert
@@ -622,8 +610,7 @@ until our wedding night. Could you please advise me?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His Messenger.
+\ANS_INTRO
 
 May Allah guide you and your cousin. If you mean by _katb al-kitāb_ an
 engagement (_khiṭbah_), I should inform you that _khiṭbah_ is just a promise to
@@ -679,8 +666,7 @@ then what is _zinā_?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His Messenger.
+\ANS_INTRO
 
 May Allah guide us all to the Straight Path. Islam recognises the rights and
 dignity of the captives. First of all, one has to bear in mind that the war must
@@ -721,8 +707,7 @@ I want to change her name. What is the Islamic procedure for this?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His Messenger.
+\ANS_INTRO
 
 May Allah bless your newborn and grant her with long life and good health. As
 for the name, you just need to change it and make sure the new name is great
@@ -753,8 +738,7 @@ for the sake of the boy? _Jazākum Allah khayran_.
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His Messenger.
+\ANS_INTRO
 
 Thank you for your question. It is not clear whether your relationship with that
 lady was legal or illegal. You did not mention anything about the nature of your
@@ -804,8 +788,7 @@ and raised as Muslims. _Jazākum Allah khayran_.
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His Messenger.
+\ANS_INTRO
 
 May Allah guide your father-in-law and help him to live up to your expectations.
 However, it is not advisable to hand over your kids who are Muslims to your
@@ -854,8 +837,7 @@ these reasons:
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His Messenger.
+\ANS_INTRO
 
 I wish both of you and your husband good luck. Although what you have been doing
 is not a sin, it is highly recommended that you allow your husband to have
@@ -895,8 +877,7 @@ and my husband and respects Islam, _al-ḥamdulillāh_! _Jazākum Allah khayran_
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His Messenger.
+\ANS_INTRO
 
 May Allah grant you strong _īmān_. I congratulate you for converting to the right
 and very human religion: Islam.
@@ -932,8 +913,7 @@ what should one do under such circumstances?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His Messenger.
+\ANS_INTRO
 
 Parents have rights upon their children; they also have obligations towards
 them. One of their most important rights is obedience, as stated in the
@@ -976,8 +956,7 @@ _Jazākum Allah khayran_.
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His Messenger.
+\ANS_INTRO
 
 Thanks. May Allah reward you for your good deeds to your cousin. However, you
 should bear in mind that he is a stranger to your wife, meaning your wife has to
@@ -1025,13 +1004,12 @@ to be together. I’m ashamed of what I did. What shall I do?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His Messenger.
+\ANS_INTRO
 
 It is not clear what state she was in when you divorced her. I mean whether your
 divorce took place while she was menstruating or in a state of purity during
 which you had sexual intercourse with her. In these cases, your divorce should
-not be considered valid. This is based on the hadith of Ibn ʿUmar in which the
+not be considered valid. This is based on the _hadith_ of Ibn ʿUmar in which the
 Prophet \hon{\PBUH}{\BODY} told him to return his wife when he divorced her
 while she was menstruating. Hence, I would like to have more details from our
 brother. I am of the opinion that all circumstances should be taken into
@@ -1053,8 +1031,7 @@ situation. My husband wants to accept that this is counted as one divorce.
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His Messenger.
+\ANS_INTRO
 
 Thank you for your kind question. I shall pray for you and your family for good
 relations. I do support and endorse the opinion expressed by the Imam of the
@@ -1084,8 +1061,7 @@ doctor, her husband does not have any problem except during copulation.
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His Messenger.
+\ANS_INTRO
 
 Divorce is an action that is not welcomed or encouraged by Islam. However, Islam
 does allow it when any partner feels that he/she cannot continue the marital
@@ -1119,8 +1095,7 @@ did not get the divorce from a Muslim entity. What is your view?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His Messenger.
+\ANS_INTRO
 
 I am of the opinion that she is no longer your wife since she has got a divorce
 verdict from a court in the country of residence. Certainly, that country would
@@ -1149,8 +1124,7 @@ asked about his son. Please let me know what Islam says about this.
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His Messenger.
+\ANS_INTRO
 
 Islam calls upon husbands to keep in touch with their wives while they are away.
 In the event that you mentioned, his wife has a right to revoke their marriage.
@@ -1184,8 +1158,7 @@ and still love each other? _Jazākum Allah khayran_.
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His Messenger.
+\ANS_INTRO
 
 Thank you for your interesting question. Surely, divorce is not the end of all
 human relations. In fact, Islam recommends that the couple should not forget the
@@ -1216,8 +1189,7 @@ be clear about her social duties as a Muslim. _Jazākum Allah khayran_.
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His Messenger.
+\ANS_INTRO
 We shall congratulate our new sister in Islam and pray that Allah grant her strong īmān.
 
 As far as her relationship with her ex-husband is concerned, it becomes a normal

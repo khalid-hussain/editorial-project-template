@@ -1,4 +1,8 @@
 
+::: {custom-style="PART TOPIC"}
+Part 5
+:::
+
 ::: {custom-style="MAIN TOPIC"}
 Social Affairs
 :::
@@ -19,9 +23,7 @@ ambiguity amongst the people?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 As for your forgetting to pass wet hands over your socks, you just need to pass
 the wet hands over them when you remember. You need not remake your whole _wuḍūʾ_.
@@ -48,9 +50,7 @@ Is it _haram_? Thank you for your time. _Jazākum Allah khayran_.
 
 Answer
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 Dear brother,
 Islam recognises clean friendship and mutual respect among members of the
@@ -84,9 +84,7 @@ the _hadith_ that supports this view.
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 Thank you for your question. Islam stands for clean and lawful relations between
 opposite genders.
@@ -111,9 +109,7 @@ the net as they are in person?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 The basic ruling is that one must adhere to the modesty and decency of Islamic
 teachings while communicating with the opposite gender. The content of the
@@ -133,9 +129,7 @@ Should internet chat rooms be segregated?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 Thanks. That would depend on the objective of the chatting. Islam does not
 prohibit communication between the opposite genders, but it does stand for
@@ -154,9 +148,7 @@ women? Is it like talking to non-_mahrams_ or not?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 Thanks. It is allowed for a Muslimah to take part in any useful and meaningful
 discussion as long as the discussion doesn’t contain any violation of Islamic
@@ -199,9 +191,7 @@ a woman without _ḥijāb_ and the like?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 Thanks for your question. Good causes are like introducing a scholar to the
 world in order for people to know him or showing a disease that is affecting the
@@ -228,9 +218,7 @@ should not be crossed from the woman’s side?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 Islam stands for morality and ethics at all levels and in all places, be that at
 a workplace, school, or university.
@@ -259,9 +247,7 @@ Can a man play games in which the team includes both men and non-_maḥram_ wome
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 It depends on the nature and objectives of the game. If a game includes physical
 contact between members of the opposite sex, then it is not allowed between
@@ -283,9 +269,7 @@ beach?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 Islam blocks all means leading to evils. Swimming in a public pool where males
 and females are mixed is not allowed. At such places, the _ʿawrah_ of both males
@@ -308,9 +292,7 @@ group or party become a sect? Is it not the change in agenda?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 As for what makes a group or party become a sect, I don’t get what you mean
 clearly. I need more explanation. Thank you!
@@ -329,9 +311,7 @@ _As-Salāmu ʿalaykum_. What is the Islamic view on the Tablīghī Jamāʿah?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 May Allah bless everyone works for the sake of Islam regardless of titles and
 organisations. Surely, Tablīghī Jamāʿah has been contributing a lot to the
@@ -370,9 +350,7 @@ one’s responsibilities. What is your view regarding this?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 May Allah Almighty bless everyone who works for the sake of Islam regardless the
 titles and organisations. Surely, the Tablīgh Group has been contributing a lot
@@ -484,9 +462,7 @@ this regard?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 I would point out that one should try to use it for good, not for bad purposes.
 One should not use it to attack other fellow Muslim sects or groups.
@@ -533,9 +509,7 @@ changed?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 Thanks. I see no harm for an Islamic organisation, or organisations, to take
 part in the said organisation. Muslim organisations have to be present in all
@@ -571,9 +545,7 @@ there are non-Muslims along with them?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 Those who die in such disasters should be shrouded with whatever is available.
 There shouldn’t be any worry about any mixture with others.
@@ -596,9 +568,7 @@ hurt them in any way? And can they curse him?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 Thanks for your interesting question. As far as cursing a dead person is
 concerned, Islam does not allow it, especially if the dead person is a Muslim.
@@ -631,8 +601,7 @@ to help spread the Word of Allah? Thank you.
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His Messenger.
+\ANS_INTRO
 
 Thanks very much, and may Allah grant you success in your endeavors to spread
 Islam. There is no harm or prohibition in distributing copies of the translation
@@ -667,9 +636,7 @@ benefit from the Qurʾān without touching it?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 In my opinion, there is no definitive evidence in the Qurʾān or authentic Sunnah
 categorically prohibiting non-Muslims or Muslims without ablution (_wuḍūʾ_) from
@@ -702,9 +669,7 @@ you think about this issue?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 Thank you. It doesn’t seem to be practical or easy nowadays to have special
 beaches for brothers and sisters especially in non-Muslim countries. Therefore,
@@ -990,9 +955,7 @@ clarify this matter?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 Cooperation among the nations is highly recommended in Islam. Furthermore, it is
 an obligation among Muslims. Looking into the nature of the UN, one finds that
@@ -1014,9 +977,7 @@ Cup?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 Yes, it is lawful for Muslim countries to enter world competitions and profit
 from their participation by propagating Islam and showing the peaceful and human
@@ -1040,9 +1001,7 @@ table and ambience with them)? _Jazākum Allah khayran_.
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 Islam strongly recommends its followers to mix with others in order to propagate
 Islamic teachings and principles. Therefore, you are strongly recommended to
@@ -1070,8 +1029,7 @@ country unless it is for learning or _daʿwah_?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His Messenger.
+\ANS_INTRO
 
 Thanks. There is no obligation upon a Muslim to live in an Islamic country at
 all. As a Muslim you have the right to live wherever you wish, so long as you
@@ -1102,8 +1060,7 @@ participate in voluntary action or activities with non-Muslims?
 Answer 1
 :::
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His Messenger.
+\ANS_INTRO
 
 “Volunteerism” refers to doing an activity voluntarily without being paid for it
 or without expecting any material reward from it.
@@ -1138,9 +1095,7 @@ Allah Almighty knows best.
 Answer 2
 :::
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 Surely, there are so many activities you can benefit from during your summer
 vacation, such as, taking a positive role in community services, helping the
@@ -1182,9 +1137,7 @@ in Qurʾān, Sunnah, and the practice of Muslims?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 Indeed, there are many verses in the Qurʾān which call upon Muslims to interact
 with non-Muslims, such as verses: 60:8: “Allah does not forbid you from dealing
@@ -1220,9 +1173,7 @@ think?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 There is no problem with expanding the scope of jihad to cover volunteerism. But
 I stand for calling it ‘humanitarian activities’ rather than ‘jihad’. Surely,
@@ -1245,9 +1196,7 @@ okay, if it’s not with a Muslim organisation?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 Yes, there is no harm to volunteer in a hospital or to do other voluntary acts
 with non-Muslim organisations. You should try to the best of your ability to
@@ -1266,9 +1215,7 @@ What is the possible role of volunteers during the summer break?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 Thank you. Volunteers have tremendous roles to play in their societies during
 the summer break. They should help and be a source of happiness to their
@@ -1366,9 +1313,7 @@ language _khuṭbahs_, etc.)?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 Thank you. Let us pray to Allah to grant all of us good health and mental
 stability. Being mentally and physically healthy is one of the great things that
@@ -1457,9 +1402,7 @@ water or minerals by bending downward when held over a source.
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 Dear brother, thank you for your interesting question! As far as the legal
 ruling on dowsing is concerned, it depends on the objective of doing it. This
@@ -1486,9 +1429,7 @@ angel”, etc., as a meaningless habit, is considered to be wrong or un-Islamic?
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 It would be better not to use that word or phrase because nobody has so far seen
 the face of an angel, whereas the comparison should be based on the knowledge of
@@ -1516,9 +1457,7 @@ particular, these lines? Please clarify.
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 That is an opinion, and another opinion sees this poem as a wonderful one. I
 subscribe to this second opinion. The contents of the poem may be subject to
@@ -1569,9 +1508,7 @@ permissible to remember Allah inside yourself. May Allah reward you!
 
 \ANSWER
 
-In the Name of Allah, Most Gracious, Most Merciful.
-All praise and thanks are due to Allah, and peace and blessings be upon His
-Messenger.
+\ANS_INTRO
 
 There is no harm in someone outside the bathroom greeting someone inside the
 bathroom by using _salām_. However, if one is given _salām_, then one should
