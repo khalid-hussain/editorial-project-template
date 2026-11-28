@@ -13,7 +13,7 @@ Sports and Recreation
 
 ### Summer camps
 
-\QUESTION{185}{1}{8}{Submitted by Kamal on Jun 7, 2004}
+\QUESTION{187}{1}{8}{Submitted by Kamal on Jun 7, 2004}
 
 How do Muslim youth camps help in bringing Muslim families and individuals of
 diverse backgrounds together?
@@ -52,8 +52,7 @@ Allah Almighty knows best.
 
 
 
-
-\QUESTION{186}{2}{8}{Submitted by Falih on Jun 7, 2004}
+\QUESTION{188}{2}{8}{Submitted by Falih on Jun 7, 2004}
 
 Would you please give advice to Muslim parents to reward their children with a
 summer camp in which they can have a good time together? What do you think of
@@ -85,7 +84,7 @@ Allah Almighty knows best.
 
 ### Youths avoiding temptation
 
-\QUESTION{187}{3}{8}{Submitted by Suad on Jun 7, 2004}
+\QUESTION{189}{3}{8}{Submitted by Suad on Jun 7, 2004}
 
 What are some of the ways you advise the youth, especially at universities, to
 avoid temptation (_fitnah_). It’s undoubtedly getting harder as summer arrives.
@@ -128,7 +127,7 @@ all an excellent and fruitful vacation! Allah Almighty knows best.
 
 ### Youths spending summer at the beach
 
-\QUESTION{188}{4}{8}{Submitted by Harun from Canada on Jun 7, 2004}
+\QUESTION{190}{4}{8}{Submitted by Harun from Canada on Jun 7, 2004}
 
 Some brothers suggested the idea of having Islamic beaches for brother and
 others for sisters and others for Muslim families so as to protect the
@@ -168,7 +167,7 @@ Allah Almighty knows best.
 
 ### Recreation and tourism in a non-Muslim country
 
-\QUESTION{189}{5}{8}{Submitted by Musa from the United States on May 30, 2005}
+\QUESTION{191}{5}{8}{Submitted by Musa from the United States on May 30, 2005}
 
 I have a question regarding going for vacations in Western countries. Someone
 may think of traveling to a Western country for vacation, while someone who
@@ -207,7 +206,7 @@ Allah Almighty knows best.
 
 ### _Daʿwah_ activities
 
-\QUESTION{190}{6}{8}{Submitted by Funsho on Jun 15, 2003}
+\QUESTION{192}{6}{8}{Submitted by Funsho on Jun 15, 2003}
 
 Dear Sheikh, nice to see you on IslamOnline. Concerning summer activities, can
 you please explain to us some _daʿwah_ activities that we Muslim youth in the
@@ -259,7 +258,7 @@ Allah Almighty knows best.
 
 ### The needs of youths
 
-\QUESTION{191}{7}{8}{Submitted by Samih on Jun 7, 2004}
+\QUESTION{193}{7}{8}{Submitted by Samih on Jun 7, 2004}
 
 If we want to work to help the youth in the summer break, what are the needs of
 the youth these days?
@@ -311,7 +310,7 @@ Allah Almighty knows best.
 
 ### Should girls be allowed to learn to swim?
 
-\QUESTION{192}{8}{8}{Submitted by Maryam from the United States on Jun 7, 2004}
+\QUESTION{194}{8}{8}{Submitted by Maryam from the United States on Jun 7, 2004}
 
 I read a _hadith_ that every man, woman and child must learn to swim, ride
 horses, and do archery. I assume this _hadith_ includes girls. How can a girl
@@ -367,7 +366,7 @@ Allah Almighty knows best.
 
 ### Can Muslims play pool, chess, or PC games?
 
-\QUESTION{193}{9}{8}{Submitted by on Jul 5, 2004}
+\QUESTION{195}{9}{8}{Submitted by on Jul 5, 2004}
 
 Can I play games like pool, chess, or any other PC game?
 

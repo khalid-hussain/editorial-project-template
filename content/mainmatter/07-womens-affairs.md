@@ -13,7 +13,7 @@ Women's Affairs
 
 ### The basic of _ḥijāb_
 
-Submitted by Nayeefa from Japan on Jan 5, 2004
+\QUESTION{175}{1}{7}{Submitted by Nayeefa from Japan on Jan 5, 2004}
 
 _As-Salāmu ʿalaykum_, Dear Br. Moustapha.
 
@@ -81,7 +81,7 @@ Allah Almighty knows best.
 
 ### Covering the bosom as part of _ḥijāb_ requirement
 
-\QUESTION{174}{1}{7}{Submitted by Sayed on Jan 5, 2004}
+\QUESTION{176}{2}{7}{Submitted by Sayed on Jan 5, 2004}
 
 I am a lady who strives hard to follow the Islamic teachings. My question is
 about wearing _ḥijāb_. I have read that veils are to be drawn over our bosoms.
@@ -109,7 +109,7 @@ Allah Almighty knows best.
 
 ### Accessorising the _ḥijāb_
 
-\QUESTION{175}{2}{7}{Submitted by Ahmed on Jul 19, 2004}
+\QUESTION{177}{3}{7}{Submitted by Ahmed on Jul 19, 2004}
 
 _As-Salāmu ʿalaykum_! I think the basic message of veil is not to attract men,
 but what do you say to women who make their veil attractive by accessories? What
@@ -147,7 +147,7 @@ Allah Almighty knows best.
 
 ### Wearing _ḥijāb_ in front of relatives with disabilities
 
-\QUESTION{176}{3}{7}{Submitted by Muhammad from Alaska on Dec 17, 2003}
+\QUESTION{178}{4}{7}{Submitted by Muhammad from Alaska on Dec 17, 2003}
 
 My wife has a cousin who suffers from autism. He is about 20 years old. He
 behaves like a child although he is clearly past puberty. Should my wife wear
@@ -173,7 +173,7 @@ Allah Almighty knows best.
 
 ### Does _ḥijāb_ infringe upon women’s liberty?
 
-\QUESTION{177}{4}{7}{Submitted by Muslima on Mar 31, 2003}
+\QUESTION{179}{5}{7}{Submitted by Muslima on Mar 31, 2003}
 
 I am so afraid of taking the step of wearing the _ḥijāb_. I think it’s a
 psychological matter since I worry a lot whenever I have to engage in something
@@ -208,7 +208,7 @@ Allah Almighty knows best.
 
 ### Women wearing make-up/cosmetics
 
-\QUESTION{178}{5}{7}{Submitted by Ayisha on Jan 5, 2004}
+\QUESTION{180}{6}{7}{Submitted by Ayisha on Jan 5, 2004}
 
 To what extent should a Muslim woman wear makeup/cosmetics?
 
@@ -230,7 +230,7 @@ Allah Almighty knows best.
 
 ### Women wearing wigs or artificial hair
 
-\QUESTION{179}{6}{7}{Submitted by Folakemi from Nigeria on Jul 28, 2003}
+\QUESTION{181}{7}{7}{Submitted by Folakemi from Nigeria on Jul 28, 2003}
 
 We learn from the _hadith_ that a woman is not supposed to wear artificial hair.
 What if she does so? Can she say her prayers while wearing it? Also, what
@@ -255,7 +255,7 @@ _tayammum_. This _tayammum_ is the same as the _tayammum_ for _wuḍūʾ_; the o
 difference is at the level of the intention. She should intend to remove the
 major impurity. This is mentioned in the Qurʾān: “O believers! When you rise up
 for prayer, wash your faces and your hands up to the elbows, wipe your heads,
-and wash your feet to the ankles. And if you are in a state of ˹full˺ impurity,
+and wash your feet to the ankles. And if you are in a state of [full] impurity,
 then take a full bath. But if you are ill, on a journey, or have relieved
 yourselves, or have been intimate with your wives and cannot find water, then
 purify yourselves with clean earth by wiping your faces and hands,” (Al-Māʾidah,
@@ -268,7 +268,7 @@ Allah Almighty knows best.
 
 ### Women beautifying their faces/ Islamic stance on plastic surgery
 
-\QUESTION{180}{7}{7}{Submitted by Sajjad from Alaska on Jul 5, 2004}
+\QUESTION{182}{8}{7}{Submitted by Sajjad from Alaska on Jul 5, 2004}
 
 _As-Salāmu ʿalaykum_, I would to like to know if it is allowed to beautify one’s
 face in a beauty parlor?
@@ -306,7 +306,7 @@ Allah Almighty knows best.
 
 ### Women traveling without a _maḥram_
 
-\QUESTION{181}{8}{7}{Submitted by Salma from Canada on Mar 29, 2004}
+\QUESTION{183}{9}{7}{Submitted by Salma from Canada on Mar 29, 2004}
 
 I am a university student and have been studying languages for the past two
 years in a Muslim country. This year---as a result of our outstanding
@@ -345,8 +345,7 @@ Allah Almighty knows best.
 
 
 
-
-\QUESTION{182}{9}{7}{Submitted on Apr 29, 2003}
+\QUESTION{184}{10}{7}{Submitted on Apr 29, 2003}
 
 Can a woman go for _Hajj_ or _ʿumrah_ for the second time without a _maḥram_?
 
@@ -368,7 +367,7 @@ Allah Almighty knows best.
 
 ### Polygamy and women
 
-\QUESTION{183}{10}{7}{Submitted by Albania on Apr 21, 2003}
+\QUESTION{185}{11}{7}{Submitted by Albania on Apr 21, 2003}
 
 Muslim scholars say that Allah says men and women are equal. Very conveniently,
 they also say that equality and similarity are not the same. True, men cannot
@@ -412,7 +411,7 @@ Allah Almighty knows best.
 
 ### Is the _diyyah_ of a woman half that of a man?
 
-\QUESTION{184}{11}{7}{Submitted by Sayed on Feb 25, 2003}
+\QUESTION{186}{12}{7}{Submitted by Sayed on Feb 25, 2003}
 
 _As-Salāmu ʿalaykum_. Is the _diyyah_ of women half that of men in an Islamic
 state? Thanks, and best regards.

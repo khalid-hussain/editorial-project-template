@@ -13,7 +13,7 @@ Family Affairs
 
 ### Relationship between the engaged couple
 
-\QUESTION{77}{8}{2}{Submitted by Catherine on May 12, 2003}
+\QUESTION{70}{1}{2}{Submitted by Catherine on May 12, 2003}
 
 My fiancé lives abroad, and my mother and I are planning to go and visit him. My
 concern is that we are planning to stay with him. There are two bedrooms in the
@@ -39,8 +39,7 @@ May Allah bless you all.
 Allah Almighty knows best.
 
 
-
-\QUESTION{78}{9}{2}{Submitted by A on Feb 23, 2004}
+\QUESTION{71}{2}{2}{Submitted by A on Feb 23, 2004}
 
 If two people are engaged, can they use e-mail to get to know each other? Or is
 this considered seclusion (_khalwah_), so a third party must be present?
@@ -63,7 +62,7 @@ Allah Almighty knows best.
 
 ### Qualities to look for in a spouse
 
-\QUESTION{70}{1}{2}{Submitted by Fareed on Mar 29, 2004}
+\QUESTION{72}{3}{2}{Submitted by Fareed on Mar 29, 2004}
 
 _As-Salāmu ʿalaykum_, How good is my intention to marry an Arab girl with good
 knowledge of Sharīʿah so that my children might be raised up Islamically? What
@@ -80,7 +79,7 @@ looking for. Allah Almighty knows best.
 
 ### Dower (_Mahr_)---to whom should it be given?
 
-\QUESTION{71}{2}{2}{Submitted by Sana on Jul 5, 2004}
+\QUESTION{73}{4}{2}{Submitted by Sana on Jul 5, 2004}
 
 Sir, is it wrong to get a dowry from the girl’s side? If this is done when she
 is getting married, will the marriage become invalid?
@@ -116,7 +115,7 @@ Almighty knows best.
 
 ### The importance of the guardian (_walī_) in a marriage
 
-\QUESTION{72}{3}{2}{Submitted by Sandra from Indonesia on Sep 14, 2004}
+\QUESTION{74}{5}{2}{Submitted by Sandra from Indonesia on Sep 14, 2004}
 
 I got married without a _walī_ at the age of 25 because the parents on both
 sides did not agree to the marriage. After a year, my husband divorced me,
@@ -163,7 +162,7 @@ Allah Almighty knows best.
 
 ### Financing the search for a spouse
 
-\QUESTION{73}{4}{2}{Submitted by Ahmad from India on Aug 25, 2003}
+\QUESTION{75}{6}{2}{Submitted by Ahmad from India on Aug 25, 2003}
 
 My question is that I am 30-year-old man from a middle-class family living in
 India. My parents have been searching for a spouse for me for the last five
@@ -199,7 +198,7 @@ Allah Almighty knows best.
 
 ### Searching for a spouse through the Internet
 
-\QUESTION{74}{5}{2}{Submitted by S Ahmad from UK on Feb 25, 2003}
+\QUESTION{76}{7}{2}{Submitted by S Ahmad from UK on Feb 25, 2003}
 
 _As-Salāmu ʿalaykum_, I want to know if this is allowed and _halal_ Islamically
 or not? It’s very urgent. I want to set up a Muslim matrimonial advertisement
@@ -240,7 +239,7 @@ Allah Almighty knows best.
 
 ### Disclosing a potential sexually transmitted disease (STD) in a potential spouse
 
-\QUESTION{75}{6}{2}{Submitted by Alayan from Canada on Jul 1, 2003}
+\QUESTION{77}{8}{2}{Submitted by Alayan from Canada on Jul 1, 2003}
 
 My question is about marriage with the possibility of genital warts. I committed
 _zinā_ some time ago. I have repented, and I am now a strong, devout Muslim. I
@@ -356,7 +355,7 @@ Allah Almighty knows best.
 
 ### Conjugal relations between married couples
 
-\QUESTION{81}{12}{2}{Submitted by Ashique, M.N. from Sri Lanka on Apr 29, 2003}
+\QUESTION{78}{9}{2}{Submitted by Ashique, M.N. from Sri Lanka on Apr 29, 2003}
 
 Dear brother, I got married one year and nine months ago. After this short
 period of time, I have been pushed into a situation in which I had to leave my
@@ -390,7 +389,7 @@ Allah Almighty knows best.
 
 
 
-\QUESTION{82}{13}{2}{Submitted by Abdul from United Arab Emirates on Jul 28, 2003}
+\QUESTION{79}{10}{2}{Submitted by Abdul from United Arab Emirates on Jul 28, 2003}
 
 _As-Salāmu ʿalaykum_. I will try to make my question as simple as possible. Is
 one permitted to use dirty and vulgar language during sexual intercourse with
@@ -415,7 +414,7 @@ Allah Almighty knows best.
 
 
 
-\QUESTION{83}{14}{2}{Submitted by JJ on Jul 5, 2004}
+\QUESTION{80}{11}{2}{Submitted by JJ on Jul 5, 2004}
 
 _As-Salāmu ʿalaykum_, I’m sorry if I asked something wrong. Is a blow job [oral
 sex] allowed in Islam? My intention is to know the legality, not to make fun.
@@ -441,7 +440,7 @@ Allah Almighty knows best.
 
 ### The right of a wife to _ḥijāb_
 
-\QUESTION{84}{15}{2}{Submitted by Fatimah from the United States on Jan 16, 2007}
+\QUESTION{81}{12}{2}{Submitted by Fatimah from the United States on Jan 16, 2007}
 
 I have been married for almost a year now. My husband had been living in America
 for the past few years, and I joined him here after marriage. When I came here,
@@ -507,7 +506,7 @@ Allah protect you both and strengthen your faith and practice.
 
 ### Marriage before older siblings
 
-\QUESTION{76}{7}{2}{Submitted by PAS on Apr 21, 2003}
+\QUESTION{82}{13}{2}{Submitted by PAS on Apr 21, 2003}
 
 Is it permissible for me to marry before my brothers and sisters? I am the
 second in order among them. How grave is this act?
@@ -528,7 +527,7 @@ Allah Almighty knows best.
 
 ### Marriage of a Muslim man to a woman not from the People of the Book (Ahl al-Kitāb) and divorcing her
 
-\QUESTION{85}{16}{2}{Submitted by Salma from the United States on Jul 19, 2004}
+\QUESTION{83}{14}{2}{Submitted by Salma from the United States on Jul 19, 2004}
 
 I am a non-Muslim woman who was married to a Muslim man. When we got married, I
 was not Muslim, nor was I a “woman of the Book”. Last year I filed for divorce
@@ -600,7 +599,7 @@ Allah Almighty knows best.
 
 ### Conjugal relationships after the marriage contract but before the wedding celebration (_walīmah_)
 
-\QUESTION{79}{10}{2}{Submitted by Habib from the United States on Jan 5, 2004}
+\QUESTION{84}{15}{2}{Submitted by Habib from the United States on Jan 5, 2004}
 
 _As-Salāmu ʿalaykum_. I had _katb al-kitāb_ with my cousin about a month ago. Thus,
 Islamically we are married, but we are not going to have our wedding feast until
@@ -648,7 +647,7 @@ Allah Almighty knows best.
 
 ### Conjugal relationships with a slave woman and what constitutes _zinā_
 
-\QUESTION{80}{11}{2}{Submitted by Babar from Pakistan on Feb 23, 2004}
+\QUESTION{85}{16}{2}{Submitted by Babar from Pakistan on Feb 23, 2004}
 
 _As-Salāmu ʿalaykum_. Yesterday, I was sitting with my friends, and one of them
 made the following claims:
@@ -674,9 +673,9 @@ be justified and lawful according to Islamic teachings. It should be allowed
 under the jurisdiction of the leaders not individuals. In addition to that,
 whoever is interested in getting married to a female captive, he must follow
 recommended procedures as stated in the Qurʾān: “But if any of you cannot afford
-to marry a free believing woman, then ˹let him marry˺ a believing bondwoman
-possessed by one of you. Allah knows best ˹the state of˺ your faith ˹and
-theirs˺. You are from one another. So marry them with the permission of their
+to marry a free believing woman, then [let him marry] a believing bondwoman
+possessed by one of you. Allah knows best [the state of] your faith [and
+theirs]. You are from one another. So marry them with the permission of their
 owners, giving them their dowry in fairness, if they are chaste, neither
 promiscuous nor having secret affairs...” (Al-Nisāʾ, 4:25)
 

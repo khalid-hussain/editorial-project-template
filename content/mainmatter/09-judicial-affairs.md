@@ -13,7 +13,7 @@ Judicial Affairs
 
 ### Definition of _Fatwa_
 
-\QUESTION{194}{1}{9}{Submitted by Mike on Feb 25, 2003}
+\QUESTION{196}{1}{9}{Submitted by Mike on Feb 25, 2003}
 
 I’m interested in the meaning of _fatwa_ and its amenability to being redefined.
 Isn’t a _fatwa_ supposed to be the truth? If so, how can the truth be redefined?
@@ -39,7 +39,7 @@ Allah Almighty knows best.
 
 ### Differences between schools of fiqh
 
-\QUESTION{195}{2}{9}{Submitted by Meeran on Jul 5, 2004}
+\QUESTION{197}{2}{9}{Submitted by Meeran on Jul 5, 2004}
 
 What should be the stance of common Muslims regarding different schools of
 thought?
@@ -63,7 +63,7 @@ Allah Almighty knows best.
 
 ### Misconceptions about applying Sharīʿah law
 
-\QUESTION{196}{3}{9}{Submitted by Kamal Funsho from Nigeria on Nov 28, 2005}
+\QUESTION{198}{3}{9}{Submitted by Kamal Funsho from Nigeria on Nov 28, 2005}
 
 Respected scholar, _as-Salām ʿAlalykum_,
 
@@ -105,7 +105,7 @@ would be refuted.
 
 ### Does Islam Call for Killing?
 
-\QUESTION{197}{4}{9}{Submitted by Drame Mohamed from Angola on Jun 15, 2003}
+\QUESTION{199}{4}{9}{Submitted by Drame Mohamed from Angola on Jun 15, 2003}
 
 Does Islam call for killing the other?
 
@@ -139,7 +139,7 @@ Allah Almighty knows best.
 
 ### Verbally denouncing one’s faith to save one’s life
 
-\QUESTION{198}{5}{9}{Submitted by Nabil from Canada on Mar 31, 2003}
+\QUESTION{200}{5}{9}{Submitted by Nabil from Canada on Mar 31, 2003}
 
 If a Muslim’s life was in danger, could he denounce Islam in order to save his
 life, while in his heart he still accepts Islam?

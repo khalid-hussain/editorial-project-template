@@ -1011,7 +1011,7 @@ up for the days I missed before last year? _Jazākum Allah khayran_.
 May Allah accept your fast and grant your newborn baby longevity and good luck,
 Amen. As for those days that you couldn't make up due to the reasons you have
 mentioned, you should try to do them as soon as possible, as is stated in the
-Glorious Qurʾān: "But whoever is ill or on a journey, then ˹let them fast˺ an
+Glorious Qurʾān: "But whoever is ill or on a journey, then [let them fast] an
 equal number of days after Ramaḍān" (Al-Baqarah, 2:185). You shouldn't be
 worried about being late in making up for these days.
 

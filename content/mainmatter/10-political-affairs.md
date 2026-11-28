@@ -9,12 +9,11 @@ Political Affairs
 
 # Political Affairs
 
-
 ## The Israeli-Palestinian conflict
 
 ### Should the Palestinians surrender?
 
-\QUESTION{199}{1}{10}{Submitted by Tengku Ahmad Hazri from Malaysia on Sep 7, 2004}
+\QUESTION{201}{1}{10}{Submitted by Tengku Ahmad Hazri from Malaysia on Sep 7, 2004}
 
 _As-Salāmu ʿalaykum_.
 
@@ -65,7 +64,7 @@ Allah Almighty knows best.
 
 ### What is happening in Palestine in light of _hadith_
 
-\QUESTION{200}{2}{10}{Submitted by Abdur Raqib from India on Sep 7, 2004}
+\QUESTION{202}{2}{10}{Submitted by Abdur Raqib from India on Sep 7, 2004}
 
 _As-Salāmu ʿalaykum wa rahmatullah_
 
@@ -109,7 +108,7 @@ Allah Almighty knows best.
 
 ### Martyrdom operations carried out by the Palestinians
 
-\QUESTION{201}{3}{10}{Submitted by Ihsaan from South Africa on Mar 31 ,2003}
+\QUESTION{203}{3}{10}{Submitted by Ihsaan from South Africa on Mar 31 ,2003}
 
 _As-Salāmu ʿalaykum_. The question of suicide bombing remains a serious concern
 for many Muslims. Could you please clarify this issue? Thank you in advance.
@@ -135,7 +134,7 @@ Allah Almighty knows best.
 
 
 
-\QUESTION{202}{4}{10}{Submitted by A from Netherlands on Sep 7, 2004}
+\QUESTION{204}{4}{10}{Submitted by A from Netherlands on Sep 7, 2004}
 
 _As-Salāmu ʿalaykum_.
 
@@ -221,7 +220,7 @@ Allah Almighty knows best.
 
 ### The role of scholars regarding the Palestinian crisis
 
-\QUESTION{203}{5}{10}{Submitted by Hadi on Nov 9, 2006}
+\QUESTION{205}{5}{10}{Submitted by Hadi on Nov 9, 2006}
 
 Dear scholars, _as-Salām ʿalaykum_. I want to ask what is the role of the Muslim
 scholars in serving and defending the Palestinian cause? _Jazākum Allah
@@ -258,7 +257,7 @@ best ability.
 
 
 
-\QUESTION{204}{6}{10}{Submitted on Nov 29, 2006}
+\QUESTION{206}{6}{10}{Submitted on Nov 29, 2006}
 
 In light of the current economic blockade imposed on the Palestinian people and
 its elected government, what is the role of Muslim scholars regarding this
@@ -309,7 +308,7 @@ Allah Almighty knows best.
 
 ### Helping fellow Palestinians who have been wronged
 
-\QUESTION{205}{7}{10}{Submitted by Lojy on Jul Feb 24, 2004}
+\QUESTION{207}{7}{10}{Submitted by Lojy on Jul Feb 24, 2004}
 
 Respected scholar, I’d like to know the Islamic ruling on hacking web sites that
 serve the American and Israeli interests on the internet.
@@ -342,8 +341,7 @@ evil sites.
 Allah Almighty knows best.
 
 
-
-\QUESTION{206}{8}{10}{Submitted by Ahmad on Sep 7, 2004}
+\QUESTION{208}{8}{10}{Submitted by Ahmad on Sep 7, 2004}
 
 _As-Salāmu ʿalaykum_.
 
@@ -380,8 +378,7 @@ sacred mosque in Islam.
 Allah Almighty knows best.
 
 
-
-\QUESTION{207}{9}{10}{Submitted by Suaad on Sep 7, 2004}
+\QUESTION{209}{9}{10}{Submitted by Suaad on Sep 7, 2004}
 
 How can a Muslim woman—who lives outside Palestine—help the oppressed
 Palestinians?
@@ -407,7 +404,7 @@ Allah Almighty knows best.
 
 
 
-\QUESTION{208}{10}{10}{Submitted by Martyrdom-Loving on Aug 30, 2005}
+\QUESTION{210}{10}{10}{Submitted by Martyrdom-Loving on Aug 30, 2005}
 
 After years of struggle and resistance, the brave resistance of the Palestinians
 managed to force the Zionists to run away from Gaza, and _inshāʾ Allah_, they
@@ -446,7 +443,7 @@ Let us confirm that we are among them. God is Great and All-knowing!
 
 
 
-\QUESTION{209}{11}{10}{Submitted by Jack from Canada on Jul 27, 2006}
+\QUESTION{211}{11}{10}{Submitted by Jack from Canada on Jul 27, 2006}
 
 How can Muslim individuals living in the West serve the common cause of Islam
 despite the fact that some Western governments are silent and others seem to be
@@ -482,7 +479,7 @@ the West!
 
 ### Supporting war victims, including Lebanon
 
-\QUESTION{210}{12}{10}{Submitted by Ahmad from Canada on Jul 27, 2006}
+\QUESTION{212}{12}{10}{Submitted by Ahmad from Canada on Jul 27, 2006}
 
 Respected scholar, what role should individuals play in the current crisis in
 Palestine and Lebanon?
@@ -518,7 +515,7 @@ Iraq!
 
 
 
-\QUESTION{211}{13}{10}{Submitted by Ali from Australia on Jul 27, 2006}
+\QUESTION{213}{13}{10}{Submitted by Ali from Australia on Jul 27, 2006}
 
 How to stop the aggression on Lebanon and how to change the public opinion in
 favour of the oppressed peoples in Lebanon and Palestine?
@@ -551,7 +548,7 @@ sisters, sons, and daughters!
 
 
 
-\QUESTION{212}{14}{10}{Submitted by Hasan from France on Jul 27, 2006}
+\QUESTION{214}{14}{10}{Submitted by Hasan from France on Jul 27, 2006}
 
 In the light of the war against Lebanon, who is to blame? Should we blame
 Hizbullah or the Israeli aggression?
@@ -584,7 +581,7 @@ destruction!
 
 
 
-\QUESTION{213}{15}{10}{Submitted by Abdurahman on Jul 27, 2006}
+\QUESTION{215}{15}{10}{Submitted by Abdurahman on Jul 27, 2006}
 
 If one goes to support his brothers/sisters in Lebanon to defend them (even
 though he is not trained in fighting), will he be considered a _shahīd_ if he is
@@ -612,7 +609,7 @@ intellectual jihad!
 
 
 
-\QUESTION{214}{16}{10}{Submitted by Zeinab from Egypt on Jul 27, 2006}
+\QUESTION{216}{16}{10}{Submitted by Zeinab from Egypt on Jul 27, 2006}
 
 How can aid reach the beleaguered victims under occupation?
 
@@ -631,7 +628,7 @@ the oppressors and aggressors!
 
 ### Boycotting Israeli and American goods
 
-\QUESTION{215}{17}{10}{Submitted by Abdul Haq on Apr 29, 2003}
+\QUESTION{217}{17}{10}{Submitted by Abdul Haq on Apr 29, 2003}
 
 Dear Dr. Sano, I have diabetes. Insulin, which is required for its control, is
 imported from the US. Should I boycott it or keep using it?
@@ -664,7 +661,7 @@ Allah Almighty knows best.
 
 
 
-\QUESTION{216}{18}{10}{Submitted by Noureddine from Belgium on Sep 7, 2004}
+\QUESTION{218}{18}{10}{Submitted by Noureddine from Belgium on Sep 7, 2004}
 
 Dear sir,
 
@@ -710,7 +707,7 @@ Allah Almighty knows best.
 
 ### The Role of Muslim Governments against the Blockade of Palestine
 
-\QUESTION{222}{24}{10}{Submitted on May 14, 2006}
+\QUESTION{219}{19}{10}{Submitted on May 14, 2006}
 
 We have all heard about the financial blockade on Palestine. What is the role of
 Muslim individuals and governments toward Palestine?
@@ -749,7 +746,7 @@ end to this critical and human crisis.
 
 
 
-\QUESTION{223}{25}{10}{Submitted by Ali on May 16, 2006}
+\QUESTION{220}{20}{10}{Submitted by Ali on May 16, 2006}
 
 Respected scholars, _As-Salāmu ʿalaykum_. Could you please shed some light on
 the attitude of some Muslim governments that help in one way or the other the
@@ -791,7 +788,7 @@ show Muslim governments the way out of this crisis.
 
 ### Muslims support of political forces killing fellow Muslims
 
-\QUESTION{217}{19}{10}{Submitted by Anderson from Ukraine on Mar 31, 2003}
+\QUESTION{221}{21}{10}{Submitted by Anderson from Ukraine on Mar 31, 2003}
 
 What is the Islamic ruling regarding those who support the American troops and
 help provide them with the necessary logistic support they need in their war
@@ -827,7 +824,7 @@ Allah Almighty knows best.
 
 
 
-\QUESTION{218}{20}{10}{Submitted by Shadi on Feb 23, 2004}
+\QUESTION{222}{22}{10}{Submitted by Shadi on Feb 23, 2004}
 
 _As-Salāmu ʿalaykum_! Please clarify how Muslims can defend and support Muslims
 in Palestine, Iraq, etc., through the Internet.
@@ -863,7 +860,7 @@ Allah Almighty knows best.
 
 ### Iraq’s obligation to resist occupation
 
-\QUESTION{219}{21}{10}{Submitted by Shadi on Jul 28, 2003}
+\QUESTION{223}{23}{10}{Submitted by Shadi on Jul 28, 2003}
 
 Dear Dr. Sano, _As-Salāmu ʿalaykum_. As you know, Iraqis are suffering a lot due
 to the occupation. Is it permissible for a Muslim to assist the occupation in
@@ -921,7 +918,7 @@ Allah Almighty knows best.
 
 ### The role of Muslim leaders in the aggression against Muslims
 
-\QUESTION{220}{22}{10}{Submitted by Sami from the United Kingdom on Jul 27, 2006}
+\QUESTION{224}{24}{10}{Submitted by Sami from the United Kingdom on Jul 27, 2006}
 
 Dear Sir, we all heard about the position of so-called Muslim leaders of Arab
 countries regarding the aggressive war on Lebanon. In fact, their positions were
@@ -948,7 +945,7 @@ protecting the innocent people in Lebanon and Palestine and everywhere!
 
 
 
-\QUESTION{221}{23}{10}{Submitted by Shadi from Malaysia on Jul 27, 2006}
+\QUESTION{225}{25}{10}{Submitted by Shadi from Malaysia on Jul 27, 2006}
 
 Dear Dr. Sano, what do you say to Muslim leaders from one side and the so-called
 Muslim community from another side? I am speaking about their stances regarding
@@ -979,7 +976,7 @@ atrocity and genocide!
 
 ### Muslims uniting through the use of the internet
 
-\QUESTION{224}{26}{10}{Submitted by Ibrahim on Feb 23, 2004}
+\QUESTION{226}{26}{10}{Submitted by Ibrahim on Feb 23, 2004}
 
 _Asalamu ʿalaykum_. Why don’t sincere Muslim scholars unite via the internet to
 enlighten the Muslim ummah since this is difficult in many Muslim countries
@@ -1009,7 +1006,7 @@ Allah Almighty knows best.
 
 ### Voting for a US Candidate Supporting Attacks against Muslims
 
-\QUESTION{225}{27}{10}{Submitted by Robin from the United States on Mar 29, 2004}
+\QUESTION{227}{27}{10}{Submitted by Robin from the United States on Mar 29, 2004}
 
 I would like to know if it is permissible for a Muslim to vote for a
 presidential candidate who supported the pre-emptive strike against Iraq. Thank
@@ -1056,7 +1053,7 @@ Allah Almighty knows best.
 
 ### Women holding public positions
 
-\QUESTION{226}{28}{10}{Submitted by Lene from Denmark on Mar 29, 2004}
+\QUESTION{228}{28}{10}{Submitted by Lene from Denmark on Mar 29, 2004}
 
 According to Islam, is it allowed for women to run for political offices?
 

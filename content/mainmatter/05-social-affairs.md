@@ -13,7 +13,7 @@ Social Affairs
 
 ### Relationship between males and females
 
-\QUESTION{123}{2}{5}{Submitted by Zarif from Canada on Mar 31, 2003}
+\QUESTION{122}{1}{5}{Submitted by Zarif from Canada on Mar 31, 2003}
 
 _As-Salāmu ʿalaykum_. If I forget to pass wet hands over my socks while making
 _wuḍūʾ_ and then I sit down and remember, can I go back and just pass the wet
@@ -39,7 +39,7 @@ Allah Almighty knows best.
 
 
 
-\QUESTION{124}{3}{5}{Submitted by Abdullah on Apr 21, 2003}
+\QUESTION{123}{2}{5}{Submitted by Abdullah on Apr 21, 2003}
 
 Respected scholar, _As-Salāmu ʿalaykum_. What are the limits of the
 relationships between males and females? Is it permissible to have boyfriends or
@@ -76,7 +76,7 @@ Allah Almighty knows best.
 
 
 
-\QUESTION{125}{4}{5}{Submitted by Gary on Jul 19, 2004}
+\QUESTION{124}{3}{5}{Submitted by Gary on Jul 19, 2004}
 
 What is the Islamic view on a normal relationship/friendship between a man and a
 woman? If it is forbidden (_haram_), please tell us the verse of the Qurʾān or
@@ -97,7 +97,7 @@ Allah Almighty knows best.
 
 ### Relationship between opposite genders through the internet
 
-\QUESTION{126}{5}{5}{Submitted by A on Feb 23, 2004}
+\QUESTION{125}{4}{5}{Submitted by A on Feb 23, 2004}
 
 I understand that when speaking to members of the opposite gender, one must
 adhere to the Islamic principles such as speaking modestly, keeping the
@@ -123,7 +123,7 @@ Allah Almighty knows best.
 
 
 
-\QUESTION{127}{6}{5}{Submitted by Ibrahim from Canada on Feb 23, 2004}
+\QUESTION{126}{5}{5}{Submitted by Ibrahim from Canada on Feb 23, 2004}
 
 Should internet chat rooms be segregated?
 
@@ -141,7 +141,7 @@ Allah Almighty knows best.
 
 
 
-\QUESTION{128}{7}{5}{Submitted by Muslimah on Feb 23, 2004}
+\QUESTION{127}{6}{5}{Submitted by Muslimah on Feb 23, 2004}
 
 _Asalamu ʿalaykum_, is participating in discussion forums allowed for Muslim
 women? Is it like talking to non-_mahrams_ or not?
@@ -176,7 +176,7 @@ Allah Almighty knows best.
 
 
 
-\QUESTION{129}{8}{5}{Submitted by Maysoun on Feb 23, 2004}
+\QUESTION{128}{7}{5}{Submitted by Maysoun on Feb 23, 2004}
 
 Brother, Dr. Sano! _Masha Allah_, you are amazing! Quick question for you! I use
 MSN all the time, and on the new versions of MSN there is something called the
@@ -210,7 +210,7 @@ Allah Almighty knows best.
 
 ### Relationship between opposite genders in the workplace
 
-\QUESTION{130}{9}{5}{Submitted on Sep 14, 2004}
+\QUESTION{129}{8}{5}{Submitted on Sep 14, 2004}
 
 What does Islam say about the relationship between a man and a married, or
 unmarried, woman in the workplace? In other words, what are the red lines that
@@ -241,7 +241,7 @@ Allah Almighty knows best.
 
 ### Relationship between opposite genders in sports and recreation
 
-\QUESTION{131}{10}{5}{Submitted by Azad on May 12, 2003}
+\QUESTION{130}{9}{5}{Submitted by Azad on May 12, 2003}
 
 Can a man play games in which the team includes both men and non-_maḥram_ women?
 
@@ -261,7 +261,7 @@ Allah Almighty knows best.
 
 
 
-\QUESTION{132}{11}{5}{Submitted by Heba on Jun 15, 2003}
+\QUESTION{131}{10}{5}{Submitted by Heba on Jun 15, 2003}
 
 _As-Salāmu ʿalaykum_. Is it _halal_ (lawful) for a girl to go swimming in a
 public pool where there will be males and females spending a vacation on the
@@ -285,7 +285,7 @@ Allah Almighty knows best.
 
 ## Religious Groups
 
-Question:	Submitted by M. Abul Hasan from the United Kingdom on Apr 21, 2003
+\QUESTION{132}{11}{5}{Submitted by M. Abul Hasan from the United Kingdom on Apr 21, 2003}
 
 Dear scholar of Islam, _As-Salāmu ʿalaykum_. I would like to ask what makes a
 group or party become a sect? Is it not the change in agenda?
@@ -536,7 +536,7 @@ Allah Almighty knows best.
 
 ### Muslims buried in mass graves along with non-Muslims
 
-\QUESTION{138}{17}{5}{Submitted by Marwan from Indonesia on Jun 5, 2006}
+\QUESTION{137}{16}{5}{Submitted by Marwan from Indonesia on Jun 5, 2006}
 
 At times of natural disasters such as earthquakes and due to the rising death
 toll, some Muslims may be buried along with non-Muslims in one mass grave. What
@@ -561,7 +561,7 @@ Allah Almighty knows best.
 
 ### Respecting the dead in Islam
 
-\QUESTION{139}{18}{5}{Submitted by Ahmad from Singapore on Jul 1, 2003}
+\QUESTION{138}{17}{5}{Submitted by Ahmad from Singapore on Jul 1, 2003}
 
 Dear scholar, I’d like to ask a question. If one curses dead people, does it
 hurt them in any way? And can they curse him?
@@ -589,7 +589,7 @@ Allah Almighty knows best.
 
 ### How to do _daʿwah_ successfully
 
-\QUESTION{140}{19}{5}{Submitted by Shehab from Singapore on Aug 25, 2003}
+\QUESTION{139}{18}{5}{Submitted by Shehab from Singapore on Aug 25, 2003}
 
 _As-Salāmu ʿalaykum_. Propagating and spreading Islam may necessitate
 distributing or presenting copies of the Qurʾān to unbelievers. Those
@@ -628,8 +628,7 @@ overhearing it.”
 Allah Almighty knows best.
 
 
-
-\QUESTION{141}{20}{5}{Submitted by Saeed from Pakistan on Aug 25, 2003}
+\QUESTION{140}{19}{5}{Submitted by Saeed from Pakistan on Aug 25, 2003}
 
 If the Qurʾān can be touched only by the pure, how can a non-Muslim get the
 benefit from the Qurʾān without touching it?
@@ -655,7 +654,7 @@ reflection, and understanding of its divine guidance. Allah Almighty knows best.
 
 
 
-\QUESTION{142}{21}{5}{Submitted by Harun from Canada on Jun 7, 2004}
+\QUESTION{141}{20}{5}{Submitted by Harun from Canada on Jun 7, 2004}
 
 Some brothers suggested the idea of having Islamic beaches for brothers, and
 others for sisters, and others for Muslim families, so as to protect the
@@ -693,7 +692,7 @@ Allah Almighty knows best.
 
 ### The status, rights, and responsibilities of non-Muslim minorities
 
-\QUESTION{143}{22}{5}{Submitted by Remco from Netherlands on Nov 28, 2005}
+\QUESTION{142}{21}{5}{Submitted by Remco from Netherlands on Nov 28, 2005}
 
 Throughout Islamic history, non-Muslim minorities were labeled _dhimmīs_. Is this
 another variant of ‘second-class citizens’?
@@ -731,7 +730,7 @@ Allah Almighty knows best.
 
 
 
-\QUESTION{144}{23}{5}{Submitted by Tayeb from Afghanistan on Nov 28, 2005}
+\QUESTION{143}{22}{5}{Submitted by Tayeb from Afghanistan on Nov 28, 2005}
 
 How does Islam view non-Muslim minorities. Are they considered citizens of the
 country where they live, or what? What is their legal position?
@@ -766,7 +765,7 @@ Allah Almighty knows best.
 
 
 
-\QUESTION{145}{24}{5}{Submitted by Ruth from the United States on Nov 28, 2005}
+\QUESTION{144}{23}{5}{Submitted by Ruth from the United States on Nov 28, 2005}
 
 It is clear that much confusion and misunderstanding are related to _jizyah_;
 therefore, some questions need to be answered:
@@ -797,7 +796,7 @@ Allah Almighty knows best.
 
 
 
-\QUESTION{146}{25}{5}{Submitted by Dalia from Egypt on Nov 28, 2005}
+\QUESTION{145}{24}{5}{Submitted by Dalia from Egypt on Nov 28, 2005}
 
 I want to ask about _jizyah_. I heard that non-Muslims should pay a sum of money
 called _jizyah_. Is this not a form of discrimination against non-Muslims?
@@ -842,7 +841,7 @@ Allah Almighty knows best.
 
 
 
-\QUESTION{147}{26}{5}{Submitted by Estes from the United Kingdom on Nov 28, 2005}
+\QUESTION{146}{25}{5}{Submitted by Estes from the United Kingdom on Nov 28, 2005}
 
 With regard to the _jizyah_, some scholars say that it substitutes for the
 participation of non-Muslims in the army. So, if they were to participate in the
@@ -873,7 +872,7 @@ Allah Almighty knows best.
 
 
 
-\QUESTION{148}{27}{5}{Submitted by Arnold from Eritrea on Nov 28, 2005}
+\QUESTION{147}{26}{5}{Submitted by Arnold from Eritrea on Nov 28, 2005}
 
 What is the Islamic ruling regarding constructing places of worship for
 non-Muslims in Islamic countries?
@@ -901,7 +900,7 @@ Allah Almighty knows best.
 
 
 
-\QUESTION{149}{28}{5}{Submitted by Selma from Australia on Nov 28, 2005}
+\QUESTION{148}{27}{5}{Submitted by Selma from Australia on Nov 28, 2005}
 
 In Egypt, the Muslim brotherhood recently achieved sweeping success in the
 parliamentary elections; their slogan is “Islam is the Solution”. Doesn’t this
@@ -947,7 +946,7 @@ Allah Almighty knows best.
 
 ### Membership and interaction in non-Muslim organisations
 
-\QUESTION{150}{29}{5}{Submitted by Ahsan Akhtar from Pakistan on Feb 25, 2003}
+\QUESTION{149}{28}{5}{Submitted by Ahsan Akhtar from Pakistan on Feb 25, 2003}
 
 Is it allowed for a Muslim country to take membership in the United Nations?
 Some people say that it is Islamically prohibited to enter the UN. Can you
@@ -970,7 +969,7 @@ Allah Almighty knows best.
 
 
 
-\QUESTION{151}{30}{5}{Submitted by Ali from Trinidad and Tobago on Apr 21, 2003}
+\QUESTION{150}{29}{5}{Submitted by Ali from Trinidad and Tobago on Apr 21, 2003}
 
 Is it lawful for Muslim countries to enter world competitions such as the World
 Cup?
@@ -988,7 +987,7 @@ Allah Almighty knows best.
 
 
 
-\QUESTION{152}{31}{5}{Submitted by Muslima from the United Kingdom on Apr 21, 2003}
+\QUESTION{151}{30}{5}{Submitted by Muslima from the United Kingdom on Apr 21, 2003}
 
 We are two Muslims studying in the UK. One mandatory part of our course is to go
 on a field trip at a geological site in Europe. We will have to spend 10 days
@@ -1020,7 +1019,7 @@ Allah Almighty knows best.
 
 ### Living in a non-Muslim country
 
-\QUESTION{153}{32}{5}{Submitted by A from Netherlands on Mar 29, 2004}
+\QUESTION{152}{31}{5}{Submitted by A from Netherlands on Mar 29, 2004}
 
 _As-Salāmu ʿalaykum_,
 
@@ -1050,7 +1049,7 @@ Allah Almighty knows best.
 
 ### Volunteerism in the community and in non-Muslim organisations
 
-\QUESTION{154}{33}{5}{Submitted by Ali from Egypt on Jun 15, 2003}
+\QUESTION{153}{32}{5}{Submitted by Ali from Egypt on Jun 15, 2003}
 
 Dear scholar, _as-Salām Alaykum_. Would you please tell me what is meant by
 volunteerism? And is it okay for me, as a Muslim living in the West, to
@@ -1129,7 +1128,7 @@ Allah Almighty knows best.
 
 
 
-\QUESTION{155}{34}{5}{Submitted by Muhammad from Egypt on Jun 15, 2003}
+\QUESTION{154}{33}{5}{Submitted by Muhammad from Egypt on Jun 15, 2003}
 
 I admire your answer to the questions of Mahmud and Ali on volunteerism. Could
 you please give further details and evidence for this concept in Islam as stated
@@ -1163,7 +1162,8 @@ right path!
 Allah Almighty knows best.
 
 
-\QUESTION{156}{35}{5}{Submitted by Badr on Jun 15, 2003}
+
+\QUESTION{155}{34}{5}{Submitted by Badr on Jun 15, 2003}
 
 As a student of international relations, don’t you think that the word
 ‘volunteerism’ may be somehow linked to the word ‘jihad’ in that both aim at
@@ -1186,7 +1186,7 @@ Allah Almighty knows best.
 
 
 
-\QUESTION{157}{36}{5}{Submitted by Khadijah from the United States on Jun 15, 2003}
+\QUESTION{156}{35}{5}{Submitted by Khadijah from the United States on Jun 15, 2003}
 
 I live quite far from any mosque, and there are no Muslim activities or
 organisations near me. Can I spend my summer---and maybe some of my free time
@@ -1209,7 +1209,7 @@ Allah Almighty knows best.
 
 
 
-\QUESTION{158}{37}{5}{Submitted by Ahmad from the United Kingdom on Jun 15, 2003}
+\QUESTION{157}{36}{5}{Submitted by Ahmad from the United Kingdom on Jun 15, 2003}
 
 What is the possible role of volunteers during the summer break?
 
@@ -1241,7 +1241,7 @@ Allah Almighty knows best.
 
 
 
-\QUESTION{159}{38}{5}{Submitted by Ali from Germany on Jun 17, 2003}
+\QUESTION{158}{37}{5}{Submitted by Ali from Germany on Jun 17, 2003}
 
 Dear scholar, _as-Salām ʿalaykum_. Is it okay for me as a Muslim living in the
 West to participate in volunteer projects with non-Muslims? _Jazākum Allah
@@ -1303,7 +1303,7 @@ with Muslims as well as with non-Muslims. May Allah bless you!”
 
 ### Welfare of disabled in the Muslim community
 
-\QUESTION{137}{16}{5}{Submitted by Rahman on Sep 14, 2004}
+\QUESTION{159}{38}{5}{Submitted by Rahman on Sep 14, 2004}
 
 What are the rights of the mentally and physically disabled in the Muslim
 community? In other words, what evidence is provided in Islam to show Muslims
@@ -1498,9 +1498,11 @@ Therefore, you should let your cat grow its claws and find other ways of
 protecting your furniture other than hurting or harming innocent and friendly
 animals like cats.
 
+
+
 ### Etiquette of greeting in the bathroom
 
-\QUESTION{122}{1}{5}{Submitted by Ali from the United States on Jul 1, 2003}
+\QUESTION{165}{44}{5}{Submitted by Ali from the United States on Jul 1, 2003}
 
 Respected Sheikh, I would like to know if it is permissible to give the
 greetings in the bathroom (saying: _As-Salāmu ʿalaykum_) and is it also

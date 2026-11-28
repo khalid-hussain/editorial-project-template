@@ -250,7 +250,7 @@ Prophet \hon{\PBUH}{\BODY}.
 
 ### Internet-based learning
 
-\QUESTION{108}{9}{3}{Submitted by Abu Bilal on Feb 23, 2004}
+\QUESTION{106}{7}{3}{Submitted by Abu Bilal on Feb 23, 2004}
 
 Is there a need for internet-based learning in the near future?
 
@@ -273,9 +273,13 @@ around the globe.
 
 Allah Almighty knows best.
 
+
+
+
+
 ### Etiquette of the Seeker of Knowledge
 
-\QUESTION{109}{10}{3}{Submitted by Sana on Jan 5, 2004}
+\QUESTION{107}{8}{3}{Submitted by Sana on Jan 5, 2004}
 
 I want to ask you about the relationship between the student and the teacher
 from an Islamic perspective. I also want to ask you, how shall a student react
@@ -313,7 +317,7 @@ knows best.
 
 ### Discipline: Hitting and verbally abusing children
 
-\QUESTION{111}{12}{3}{Submitted by Rafiq on Apr 21, 2003}
+\QUESTION{108}{9}{3}{Submitted by Rafiq on Apr 21, 2003}
 
 Can a mosque imam hit a child for whatever reason? Can he hit a child at all? If
 so, what are the limits that a child can be hit, i.e., on the face, on the back,
@@ -352,7 +356,7 @@ Allah Almighty knows best.
 
 ### Can a Muslim study in a Catholic school?
 
-\QUESTION{112}{13}{3}{Submitted by Fabio from Brazil on Mar 31, 2003}
+\QUESTION{109}{10}{3}{Submitted by Fabio from Brazil on Mar 31, 2003}
 
 My daughter is studying in a Christian school because there is no Islamic school
 near my home. Is there any problem with that? Thanks.
@@ -374,11 +378,15 @@ then you have to guide her and correct any wrong belief that she may acquire.
 
 Allah Almighty knows best.
 
+
+
+
+
 ## Miscellaneous Education-Related Matters
 
 ### Responding to inaccurate information published about Islam
 
-\QUESTION{106}{7}{3}{Submitted by Danial from Malaysia on May 12, 2003}
+\QUESTION{110}{11}{3}{Submitted by Danial from Malaysia on May 12, 2003}
 
 I am a university student at the moment. My question is related to the issue of
 freedom of expression. If a person were to express his/her own personal views,
@@ -409,8 +417,7 @@ express ourselves.
 Allah Almighty knows best.
 
 
-
-\QUESTION{107}{8}{3}{Submitted by Dick from the United States on Jul 1, 2003}
+\QUESTION{111}{12}{3}{Submitted by Dick from the United States on Jul 1, 2003}
 
 Could you please shed some light on what a Muslim’s response should be to
 criticism like the one that follows? In a book called _Militant Islam Reaches
@@ -484,7 +491,7 @@ beauty of this great and wonderful religion (Islam). Allah Almighty knows best.
 <!-- TODO: This seems out of place -->
 ### Seeking knowledge: A key to gaining Allah’s Pleasure
 
-\QUESTION{110}{11}{3}{Submitted by Tarek on Mar 29, 2004}
+\QUESTION{112}{13}{3}{Submitted by Tarek on Mar 29, 2004}
 
 I feel very blessed that I am able to submit my questions freely on your website
 and would like to thank each person who is part of this organisation. My

@@ -13,7 +13,7 @@ Health Issues
 
 ### Eating out with non-Muslim friends and colleagues
 
-\QUESTION{165}{1}{6}{Submitted by Jamal from Canada on Apr 21, 2003}
+\QUESTION{166}{1}{6}{Submitted by Jamal from Canada on Apr 21, 2003}
 
 _As-Salāmu ʿalaykum_, I often go out for lunch and dinner with professional and
 personal friends, and I often find myself in an awkward position of stressing
@@ -40,7 +40,7 @@ Allah Almighty knows best.
 
 ### Ingredients in food
 
-\QUESTION{166}{2}{6}{Submitted by Ikmal from US on Mar 31, 2003}
+\QUESTION{167}{2}{6}{Submitted by Ikmal from US on Mar 31, 2003}
 
 I live in America. What should I do when I find out some of the food that I have
 eaten was not halal? And what should I do if my soap and toothpaste contains
@@ -62,7 +62,7 @@ Allah Almighty knows best.
 
 
 
-\QUESTION{167}{3}{6}{Submitted by K on Apr 21, 2003}
+\QUESTION{168}{3}{6}{Submitted by K on Apr 21, 2003}
 
 I have a question about the yeast in the bread that is sold in the supermarkets
 here in Europe. Some people say that some types of yeast are grown on liquor.
@@ -82,7 +82,7 @@ Allah Almighty knows best.
 
 
 
-\QUESTION{168}{4}{6}{Submitted by Mohammad from India on Apr 29, 2003}
+\QUESTION{169}{4}{6}{Submitted by Mohammad from India on Apr 29, 2003}
 
 Respected Sheikh, I would like to ask if it is permissible to eat the chickens
 with the _halal_ label on the cover in the Gulf markets which are imported from
@@ -103,7 +103,7 @@ slaughtered them is a Muslim.
 Allah Almighty knows best.
 
 
-\QUESTION{169}{5}{6}{Submitted on Jul 28, 2003}
+\QUESTION{170}{5}{6}{Submitted on Jul 28, 2003}
 
 I want to know if it is permissible to use a cream that has urea or uric acid in
 it? I use foot cream which really helps in softening the heels. Guided by my
@@ -123,7 +123,7 @@ on the legal maxim that says: “Necessities render the prohibited permissible.�
 Allah Almighty knows best.
 
 
-\QUESTION{170}{6}{6}{Submitted by Ali from the United States on Aug 25, 2003}
+\QUESTION{171}{6}{6}{Submitted by Ali from the United States on Aug 25, 2003}
 
 As a Muslim living in the USA, can we eat anything cooked in oil made from lard,
 such as donuts, or not? Thanks.
@@ -146,7 +146,7 @@ Allah Almighty knows best.
 
 ### Food prepared by non-Muslims
 
-\QUESTION{171}{7}{6}{Submitted by Mona on Apr 29, 2003}
+\QUESTION{172}{7}{6}{Submitted by Mona on Apr 29, 2003}
 
 I live in Canada, and there are some _halal_ food stores here, so I can always
 cook _halal_ food at home, but what should I do when I’m invited to social events
@@ -178,7 +178,7 @@ Allah Almighty knows best.
 
 
 
-\QUESTION{172}{8}{6}{Submitted by Yaqub from Nigeria on Apr 29, 2003}
+\QUESTION{173}{8}{6}{Submitted by Yaqub from Nigeria on Apr 29, 2003}
 
 Can we eat the food presented to us by the People of the Book who are our
 neighbors during the days of their festivals?
@@ -196,7 +196,7 @@ and yours is permissible for them. And permissible for you in marriage are
 chaste believing women as well as chaste women of those given the Scripture
 before you---as long as you pay them their dowries in wedlock, neither
 fornicating nor taking them as mistresses. And whoever rejects the faith, all
-their good deeds will be void ˹in this life˺ and in the Hereafter they will be
+their good deeds will be void [in this life] and in the Hereafter they will be
 among the losers,” (Al-Māʾidah, 5:5).
 
 Having said this, I would like to say that there is nothing wrong in eating the
@@ -207,7 +207,7 @@ Allah Almighty knows best.
 
 
 
-\QUESTION{173}{9}{6}{Submitted by Mohamed from Canada on Sep 14, 2004}
+\QUESTION{174}{9}{6}{Submitted by Mohamed from Canada on Sep 14, 2004}
 
 As a colleague, can I invite a Hindu family for a dinner and also can I accept
 their invitation?

@@ -13,7 +13,7 @@ Economic Affairs
 
 ### Muslims working for non-Muslims
 
-\QUESTION{119}{7}{4}{Submitted by Abdur Raheem on Feb 25, 2003}
+\QUESTION{113}{1}{4}{Submitted by Abdur Raheem on Feb 25, 2003}
 
 _As-Salāmu ʿalaykum_, Can a Muslim work for a non-Muslim police force?
 
@@ -36,8 +36,7 @@ future.
 Allah Almighty knows best.
 
 
-
-\QUESTION{120}{8}{4}{Submitted by Ali from New Zealand (Aotearoa) on Apr 29, 2003}
+\QUESTION{114}{2}{4}{Submitted by Ali from New Zealand (Aotearoa) on Apr 29, 2003}
 
 _As-Salāmu ʿalaykum_, I have a question regarding something that happened to me
 today. Some Christian friends approached me to translate some materials for them
@@ -72,7 +71,7 @@ Allah Almighty knows best.
 
 ### Can Muslims work in finance institutions?
 
-\QUESTION{113}{1}{4}{Submitted by Omar on Feb 25, 2003}
+\QUESTION{115}{3}{4}{Submitted by Omar on Feb 25, 2003}
 
 Is the job of an actuary who mainly calculates insurance premiums _haram_ or
 _halal_?
@@ -92,8 +91,7 @@ on the basis of _ribā_.
 Allah Almighty knows best.
 
 
-
-\QUESTION{114}{2}{4}{Submitted by Farook on Jul 1, 2003}
+\QUESTION{116}{4}{4}{Submitted by Farook on Jul 1, 2003}
 
 Is it permissible for a Muslim to work as a software engineer for a finance
 company?
@@ -116,7 +114,7 @@ Allah Almighty knows best.
 
 ### Working in a medical profession that requires seeing the _ʿawrah_ of a person
 
-\QUESTION{121}{9}{4}{Submitted by Karima from Sweden on Mar 31, 2003}
+\QUESTION{117}{5}{4}{Submitted by Karima from Sweden on Mar 31, 2003}
 
 My job is giving medical help to men and women in the hospital or in their
 houses. Sometimes they are without clothes. It’s the only job that I can have,
@@ -150,7 +148,7 @@ Allah Almighty knows best.
 
 ### Can Muslims have a business that sells wine?
 
-\QUESTION{115}{3}{4}{Submitted by Nazier from South Africa on Aug 25, 2003}
+\QUESTION{118}{6}{4}{Submitted by Nazier from South Africa on Aug 25, 2003}
 
 _As-Salāmu ʿalaykum_. A Muslim owns a four-star hotel, and he is forced to sell
 wine in order to have a business, but he keeps the wine money separately in
@@ -185,7 +183,7 @@ Allah Almighty knows best.
 
 
 
-\QUESTION{116}{4}{4}{Submitted by Rosemary from the United States on May 21, 2006}
+\QUESTION{119}{7}{4}{Submitted by Rosemary from the United States on May 21, 2006}
 
 Scholars of Islam, _as-Salāmu ʿalaykum_. Recently, I read in the news that some
 Muslim scholars say the Ḥanafī School of fiqh may allow Muslims to sell alcohol
@@ -221,7 +219,7 @@ Allah Almighty knows best.
 
 ### Are there any circumstances where _ribā_ is permissible?
 
-\QUESTION{118}{6}{4}{Submitted by Frank from the United States on Apr 29, 2003}
+\QUESTION{120}{8}{4}{Submitted by Frank from the United States on Apr 29, 2003}
 
 Are there any circumstances when _ribā_ is _halal_?
 
@@ -256,7 +254,7 @@ Allah Almighty knows best.
 
 ### Accepting business invitations where alcohol is served
 
-\QUESTION{117}{5}{4}{Submitted by Farhat on Sep 14, 2004}
+\QUESTION{121}{9}{4}{Submitted by Farhat on Sep 14, 2004}
 
 My in-laws are very religious. They have lots of agencies for airlines. They
 also have lots of other businesses, like Islamic banking, etc. Recently they
