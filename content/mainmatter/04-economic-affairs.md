@@ -33,7 +33,7 @@ respective countries in order to defend their fellow Muslims in the future and
 to assist other Muslims in the world when they will take leading roles in the
 future.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 \QUESTION{114}{2}{4}{Submitted by Ali from New Zealand (Aotearoa) on Apr 29, 2003}
@@ -63,7 +63,7 @@ means, they are all considered sinful. Therefore, I appeal to them to look for
 other jobs that do not require doing things against our belief and religion. May
 Allah guide all of us!
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -88,7 +88,7 @@ company is a form of contributing to the promotion of _haram_. I am of the
 opinion that this issue is equal to working in conventional banks which function
 on the basis of _ribā_.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 \QUESTION{116}{4}{4}{Submitted by Farook on Jul 1, 2003}
@@ -106,7 +106,7 @@ recommended to master all branches of science and knowledge. It is an obligation
 upon them. I wish you all the best in your work, and don’t forget to stick to
 the wonderful ethics and teachings of Islam wherever you work.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -138,7 +138,7 @@ presence of the wife if the patient is a man. I do believe that being a lady you
 need to take this part into consideration when you treat a man. May Allah
 protect you.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -179,7 +179,7 @@ for selling wine. In addition to that, you have to commit yourself to avoid
 doing that from now onwards. May Allah grant you strength and faith (_īmān_) to
 do so.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -214,7 +214,7 @@ Having said that, I point out to you that there should be no consideration to
 any view or opinion that allows selling or buying alcohol for Muslims or
 non-Muslims.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -246,7 +246,7 @@ believe, do good, establish prayer, and pay alms-tax will receive their reward
 from their Lord, and there will be no fear for them, nor will they grieve,”
 (Al-Baqarah, 2:275--278).
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -283,4 +283,4 @@ physical contact with a woman who is not a close relative. Try to do your best
 for Islam while interacting or attending such occasions. May Allah give you
 strength and protection always.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST

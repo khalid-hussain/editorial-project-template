@@ -73,7 +73,7 @@ right and justice. Having said that, I appeal to the French government and all
 protectors of secularism to repudiate this action and reject it fully and
 fairly.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -101,7 +101,7 @@ In addition to that the Prophet \hon{\PBUH}{\BODY} told his in-law that nothing
 should be seen of the body of a matured woman except face and hands. Therefore,
 what you said isn’t _haram_ as long as the head and bosoms are properly covered.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -139,7 +139,7 @@ that the determination of approved color of the veil is left to the custom and
 tradition in Muslim communities; that is to say, whatever is approved by custom
 in terms of color, one should follow.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -166,7 +166,7 @@ not necessarily affect his masculinity or sexual desires. Therefore, the Islamic
 rulings governing interactions between non-_maḥram_ men and women remain
 applicable.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -201,7 +201,7 @@ have a small book full of excellent and wonderful supplications. I will pray to
 Allah Almighty to help you and give you more strength and power to defeat the
 Satan.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 ## Beautification in Islam
@@ -222,7 +222,7 @@ blocked. Wearing makeup is not forbidden unless it leads to evil. That will
 normally occur when makeup is attractive and provocative in its nature. That
 being said, there is no harm for a woman to wear decent makeup.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -261,7 +261,7 @@ yourselves, or have been intimate with your wives and cannot find water, then
 purify yourselves with clean earth by wiping your faces and hands,” (Al-Māʾidah,
 5:6).
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -296,7 +296,7 @@ mentioned in the following Qurʾānic verse: “[Satan said:] ‘I will command 
 to tamper with Allah’s creation.’ And whoever takes Satan as a guardian instead
 of Allah has certainly suffered a tremendous loss,” (Al-Nisāʾ, 4:119).
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -340,7 +340,7 @@ that a woman would always need a protector for her decency and dignity. As you
 may know, there is a lot of risk for a woman to live without a protector. All in
 all, think well and decide wisely.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -359,7 +359,7 @@ might be allowed to go for obligatory Hajj or _ʿumrah_ with trustworthy women i
 a group. As for an optional or second-time Hajj or _ʿumrah_, she shouldn’t
 bother herself to do so if she doesn’t have any _maḥram_.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -403,7 +403,7 @@ permissible with a woman.” Based on this, such a clause shall be binding if it
 was accepted freely and willingly. Conversely, if it was accepted under
 coercion, then the husband is not obliged to honor it.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -423,4 +423,4 @@ state? Thanks, and best regards.
 I am of the opinion that a woman’s _diyyah_ is equal to that of a man because the
 Holy Qurʾān doesn’t differentiate between the two genders in terms of _diyyah_.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST

@@ -47,7 +47,7 @@ holidays and vacations. This is in line with the Prophetic statement that says:
 “Your body has a right upon you, as your Lord has a right. Therefore, give each
 of them their right.” Thus, Muslims need to relax and take vacation for leisure.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -79,7 +79,7 @@ deciding for the kids every single thing. They should give them room to decide
 and choose the contents that do not contradict with Islamic teachings. May Allah
 grant all parents more wisdom in this matter.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 ### Youths avoiding temptation
@@ -159,7 +159,7 @@ should try to avoid during vacation the beaches that are full of contradiction
 with Islamic teachings. Certainly, it would be better not to expose children and
 adolescents to these beaches.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -200,7 +200,7 @@ Muslims wherever they go in this world. One should work towards upholding the
 good image and name of Islam. May Allah guide all of us and protect Islam and
 Muslims.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -255,7 +255,7 @@ disassociating our beloved religion from all evils and violations. Various
 communities could be your targets for correcting the wrong image. May Allah
 bless your efforts.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 ### The needs of youths
@@ -302,7 +302,7 @@ skillful youth, Islam will prevail one day, _inshāʾ Allah_.
 As for what the youth should do during the summer, they should seek more
 knowledge in any important fields related to or close to their specialisation.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -360,7 +360,7 @@ in the past, while today war is conducted with tanks, planes, missiles etc.
 Muslims are required to master all these weapons to protect themselves against
 attacks.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -388,4 +388,4 @@ Islam stands for the permissibility of games with the following guidelines:
 
 With these three conditions, the games should be allowed.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST

@@ -57,7 +57,7 @@ against the nature or the interest of mankind. Finally, request your friend to
 go through the Glorious Qurʾān. Surely, he will find it a wonderful and
 interesting book.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -102,7 +102,7 @@ verses have been abrogated. But continue reading and studying the Holy Qurʾān.
 Certainly, there is no doubt that what is in the _muṣḥaf_ (printed copy of the
 Qurʾān) today is considered Qurʾān.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -129,7 +129,7 @@ without being in a state of purification. In other words, _wuḍūʾ_ is not a
 prerequisite for listening to the Qurʾān. May Allah enable us to give more time
 to listening to and reading the Qurʾān.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 ### Using Internet Qurʾān and Hadith resources
@@ -146,7 +146,7 @@ books?
 Thanks. There is nothing wrong in doing so as long as you are able to get the
 correct and authentic versions.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 ### Deleting material that contains Qurʾānic verses
@@ -173,7 +173,7 @@ time to time. Surely, you don’t intend by deleting such material to undermine
 the Glorious Qurʾān; therefore, it is not a sin to do so. May Allah bless you
 with more knowledge and _taqwā_ (piety).
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 ### Is there a conflict between some _hadiths_ and science?
 
@@ -271,7 +271,7 @@ nations and civilisations.
 All in all, there is a dire need for internet-based learning for all Muslims
 around the globe.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -348,7 +348,7 @@ kids is a Sunnah of the Prophet \hon{\PBUH}{\BODY}. He used to love children and
 play with them from time to time, and he used to give them salām when he met
 them. May Allah help us to follow the Sunnah of the Prophet \hon{\PBUH}{\BODY}.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -376,7 +376,7 @@ the management of the school to do that.
 If there is no way to take the daughter outside the classroom during that time,
 then you have to guide her and correct any wrong belief that she may acquire.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -414,7 +414,7 @@ false accusation (_qadhf_). All in all, the specific punishment would depend on
 the nature of blasphemy. May God help all of us to say only the truth when we
 express ourselves.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 \QUESTION{111}{12}{3}{Submitted by Dick from the United States on Jul 1, 2003}
@@ -515,4 +515,4 @@ you will contribute to the well-being of the Muslim ummah in your place.
 Studying is considered as worship (_ʿibādah_), and you are rewarded for it. Its
 reward might be higher than collecting money for charity nowadays.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST

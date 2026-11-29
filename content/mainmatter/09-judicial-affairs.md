@@ -31,7 +31,7 @@ Therefore, he has to fear Allah about what he says. As for those who are
 inventing new _fatwas_ without having the requirements, they will be punished on
 the Day of Judgment.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -56,7 +56,7 @@ schools were friends who accepted the opinions of one another. Furthermore, they
 used to pray behind one another. They loved each other, and therefore the
 followers should follow the path of the founders.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -132,7 +132,7 @@ Let us know more about the true and real face of this great and wonderful
 religion. Believe me; Islam came for the interest and prosperity of mankind on
 this earth. May Allah guide all of us to the right path.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -161,4 +161,4 @@ denounce Islam. The Prophet \hon{\PBUH}{\BODY} said about them: “Be patient, O
 family of Yāsir, Heaven is granted to you.” Regarding this incident, Allah
 revealed the abovementioned verse of Sūrah Al-Naḥl.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST

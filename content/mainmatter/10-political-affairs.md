@@ -56,7 +56,7 @@ people. It also forbids destruction of trees, houses and properties. Islam calls
 for peace and justice. Let us all pray for a quick end to the oppression and
 humiliation.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -100,7 +100,7 @@ rights to their lands, honor, properties, and, of course, their dear lives. May
 Allah hasten the victory of our beloved Palestinian brothers and sisters against
 the oppressors.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -128,7 +128,7 @@ and enemies with all possible weapons, means, and manners. What is happening in
 the Occupied Land is not suicide but is a legitimate self-defense known as
 martyrdom operations or _al-ʿamaliyyāt al-istishhādiyyah_.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -215,7 +215,7 @@ of Zionists should not be considered as soldiers and oppressors to Palestinians.
 In this regard, they should be considered as innocent and non-combatants. The
 same thing applies to children, women and old people.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 ### The role of scholars regarding the Palestinian crisis
@@ -305,7 +305,7 @@ encompass all suffering Muslims and non-Muslims alike. This is part of their
 universal and comprehensive application of Islam as a religion calling for
 compassion and mercy towards animals, let alone human beings.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -344,7 +344,7 @@ destroy Muslims or occupy our lands. It is our legitimate right to defend
 ourselves by using all possible means including hacking and destroying those
 evil sites.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 \QUESTION{208}{8}{10}{Submitted by Ahmad on Sep 7, 2004}
@@ -381,7 +381,7 @@ liberate this beloved mosque. Let us pray for the best, and let us hope that
 Allah will allow us to pray in this mosque that is considered as the third
 sacred mosque in Islam.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 \QUESTION{209}{9}{10}{Submitted by Suaad on Sep 7, 2004}
@@ -406,7 +406,7 @@ torture. Remember Palestinian kids and women in all your activities, and do
 whatever you can. May Allah reward and grant you strength and resolve regarding
 this just cause.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -674,7 +674,7 @@ such products in treatment. Based on this, I appeal to you to continue taking
 that medicine regardless of being a product from US or elsewhere. May Allah
 shower you with good health and longevity.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -716,7 +716,7 @@ ending British colonial occupation of their land.
 Let us open our minds and hearts to all sincere and practical means leading to
 the end of atrocities and oppression.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -839,7 +839,7 @@ the Hereafter. What about those who provide all kinds of support to those people
 willing to kill Muslims or non-Muslims without any acceptable justification
 before Allah. May Allah protect all blood in Iraq and elsewhere.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -871,7 +871,7 @@ end to an unjust occupation of their land.
 
 May Allah help all oppressed and depressed Muslims all over the world.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -929,7 +929,7 @@ people. All religions on the earth condemn killing innocent people. Finally, we
 shall continue praying to Allah the Almighty to protect and help our helpless
 Iraqi brothers and sisters.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -1019,7 +1019,7 @@ among Muslims. It is an obligation stated by the Qurʾān as we read Almighty
 Allah’s statement, “And hold firmly together to the rope of Allah and do not be
 divided. And remember Allah’s favor upon you,” (Āl ʿImrān, 3:103).
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -1066,7 +1066,7 @@ Sufyān, Thumāmah, and others. The Prophet \hon{\PBUH}{\BODY} gained their hear
 through his diplomatic methods. We should learn from the sīrah and do our level
 best.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -1088,4 +1088,4 @@ doesn’t relate that to gender; therefore, whoever is qualified, whether a man 
 woman, has the right to run for political offices. There is no prohibition
 because of gender.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST

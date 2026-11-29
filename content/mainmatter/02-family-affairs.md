@@ -36,7 +36,7 @@ even if you are going to stay with your mother. I shall remind you that any
 contact with him should be in the presence of an unmarriageable male (_maḥram_).
 May Allah bless you all.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 \QUESTION{71}{2}{2}{Submitted by A on Feb 23, 2004}
@@ -57,7 +57,7 @@ If both parties commit themselves to the Islamic etiquettes of talking between
 members of the opposite sex, then there is no need for a third party to be
 present.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 ### Qualities to look for in a spouse
@@ -154,7 +154,7 @@ his parents if you can. If it turns out that the marriage cannot be saved,
 realise that this is what Allah wrote for you and keep praying to Allah to give
 you a better and more responsible husband. May Allah grant that.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -190,7 +190,7 @@ reasonable.”
 
 I wish you all the best, and may Allah grant you a good partner.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -234,7 +234,7 @@ the Hereafter for promoting any other faith except Islam. So, it is not allowed
 for a Muslim to set up such sites. Muslims need many sites, and sites at
 different levels. May God bless and guide all of us!
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 ### Disclosing a potential sexually transmitted disease (STD) in a potential spouse
@@ -330,7 +330,7 @@ _Āmīn_.
     the only One who bestows health. I shall pray for your good health and
     protection. May Allah grant you cure and remedy.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -385,7 +385,7 @@ _ghusl_, nor are they allowed to touch the Glorious Qurʾān before doing so. In
 summary, whatever is prohibited because of the discharge of semen will be
 prohibited because of masturbation.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -410,7 +410,7 @@ May Allah bless and guide you. Please remember the _hadith_ of the Prophet
 \hon{\PBUH}{\BODY}: “A believer is neither a slanderer, nor a curser, nor
 obscene, nor foul-mouthed.”
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -434,7 +434,7 @@ The legal maxim states that any means leading to evil or harm has to be blocked.
 In this regard, the couple should avoid such an act as it has been proven
 medically to be unhealthy.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -521,7 +521,7 @@ Yes, it is permissible for you to get married before your brothers and sisters
 if you wish to do so. Your marriage doesn’t depend on their marriage. However,
 you should assist and encourage them to follow your steps in this matter.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -593,7 +593,7 @@ Allah---He judges between you. And Allah is All-Knowing, All-Wise.”
 I am sure that he is fully aware of the prohibition of this marriage. May Allah
 guide him and protect you against all his wrongdoing.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -641,7 +641,7 @@ As stated early, there is no harm, in this case, to sleep together. The wedding
 feast is not a pre-condition, but it is strongly recommended by the Prophet
 \hon{\PBUH}{\BODY}.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -690,7 +690,7 @@ prohibits _zinā_ because it does not have all these meanings. It is always for
 the sex only. I hope you will clear the name of Islam from such statements and
 accusations.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -716,7 +716,7 @@ one. Islam recommends Muslims to give good and beautiful names to their kids, as
 stated by the Prophet \hon{\PBUH}{\BODY}. This is considered as a child’s right
 upon his or her parents.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -756,7 +756,7 @@ therefore, it is she who has full right to bring him up and take care of him. I
 call upon you to get married as soon as possible and keep repenting to Allah.
 May He accept your repentance.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -803,7 +803,7 @@ lead them to change their religion in the future. That is more dangerous than
 whatever your father-in-law has been doing or is going to do. This is based on
 the legal maxim which states that “all means leading to evil must be blocked.”
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 ### Treatment of non-Muslim parents
@@ -860,7 +860,7 @@ will guide them. He didn’t run away from them at all. It was his people who
 pushed him to migrate to Medina. I hope you will do your best to reconcile
 between your husband and his parents.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -898,7 +898,7 @@ In this regard, there is no harm for you to live with them or to live very close
 to them. Try your best to call them to Islam through words of wisdom and
 patience. May Allah bless them and give them courage to follow your path.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -934,7 +934,7 @@ always say to them nice and good words. You must remember that they did suffer
 because of you. Therefore, always strive to please them. May Allah bless you and
 grant you their blessings.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -983,7 +983,7 @@ hardship to his host. If he continues to refuse, you have every right to ask him
 respectfully to move out within a reasonable period. May Allah guide him, bless
 his livelihood, and protect you and your beloved wife.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -1016,7 +1016,7 @@ while she was menstruating. Hence, I would like to have more details from our
 brother. I am of the opinion that all circumstances should be taken into
 consideration before giving a final fatwa on this matter.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -1048,7 +1048,7 @@ All in all, there is no harm for you to continue your marital life, but bear in
 mind that your husband has only two more times to divorce. May Allah grant him
 patience and tolerance.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -1080,7 +1080,7 @@ However, I shall appeal to our sister to handle this matter very carefully and
 take into account different aspects of the marital relationship. May Allah grant
 her a good decision.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -1108,7 +1108,7 @@ Qurʾān: “It could be that you dislike something when it is good for you; and
 could be that you like something when it is bad for you,” (2: 216). May Allah
 bless you and grant you a better partner in the future.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -1142,7 +1142,7 @@ marriage is legal and acceptable. Yet, she should take care of their son and
 give him the necessary education he needs. This issue is known in Islamic law as
 the issue of a missing person (_mafqūd_).
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -1171,7 +1171,7 @@ Still, it is possible that people who want to meet their divorced wives in
 Heaven will be allowed to do so if they request it. After all, those in Heaven
 will be granted whatever they ask for.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -1218,4 +1218,4 @@ Accordingly, she should know that she has duties towards her kids as well as
 towards her new husband. She should try her best to combine and fulfill both of
 these duties. May Allah bless her and shower her with strength and courage.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST

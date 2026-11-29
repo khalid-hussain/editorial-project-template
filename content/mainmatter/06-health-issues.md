@@ -36,7 +36,7 @@ Furthermore, try to find a restaurant which provides _halal_ food. By doing so,
 you will avoid all the problems stated in your question. May Allah guide you and
 grant you strong _īmān_.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 ### Ingredients in food
 
@@ -58,7 +58,7 @@ future. As for soap and toothpaste that contain pork, you should try to find
 soap and toothpaste that are free from this item. They are available, by the
 grace of Allah.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -78,7 +78,7 @@ yeast, I don’t see any problem with the yeast that is used in brewing and baki
 as long as it doesn’t dominate the bread itself. Of course, if the bread turns
 into an alcoholic item, then it becomes prohibited.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -100,7 +100,7 @@ finds out that the statement is not true and is, in fact, false. As for chickens
 slaughtered without uttering _bismillah_, they are _halal_ if the person who
 slaughtered them is a Muslim.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 \QUESTION{170}{5}{6}{Submitted on Jul 28, 2003}
@@ -120,7 +120,7 @@ cream. Uric acid is regarded as impurity, but for the sake of medical treatment,
 it should be allowed and permitted whether it is processed or not. This is based
 on the legal maxim that says: “Necessities render the prohibited permissible.”
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 \QUESTION{171}{6}{6}{Submitted by Ali from the United States on Aug 25, 2003}
@@ -130,7 +130,7 @@ such as donuts, or not? Thanks.
 
 \ANSWER
 
-\ANS_INTRO A
+\ANS_INTRO
 
 A Muslim should avoid items cooked in oil made from lard. Islam forbids pork and
 lard, as clearly stated in verses 2:172, 5:3, 6:145, 16:115. For example: “He
@@ -140,7 +140,7 @@ the name of any other than Allah,” (Al-Baqarah, 2:172).
 Thus, you have to avoid eating food that is cooked in oil made from lard as much
 as you can.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -174,7 +174,7 @@ option, which is to pronounce the _tasmiyah_ (i.e., saying “In the Name of
 Allah, Most Gracious, Most Merciful) when you eat meat or chicken without
 probing if they were slaughtered according to the Islamic principles.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -203,7 +203,7 @@ Having said this, I would like to say that there is nothing wrong in eating the
 food presented to us by the People of the Book if such food is originally lawful
 for us to consume and eat.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -227,4 +227,4 @@ while attending their invitation.
 As said earlier in this session, Islam stands for cooperation and communication
 with all nations and religions.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST

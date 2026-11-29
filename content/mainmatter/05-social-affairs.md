@@ -35,7 +35,7 @@ fornication (_zinā_) without being seen by any third party. Islam prohibits
 _khalwah_ because it might lead to the prohibited _zinā_ and violation of the
 dignity of an innocent girl.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -72,7 +72,7 @@ occurrence of this issue. Parents have to work on this and help their daughters
 and sons to uphold Islamic principles in dealing and interacting with the
 opposite gender. May Allah guide all of us.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -91,7 +91,7 @@ opposite genders.
 
 In other words, Islam does not prevent the relationship between them unless it is proven to lead to evil, in which case it should be stopped and blocked. However, each relationship should be detailed in order to give a clear and direct answer.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -119,7 +119,7 @@ nicely and avoiding any manipulating gestures.
 As for sending jokes, the content of the joke should be constructive, and it
 should not harm, nor should it lead to any bad or evil deed.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -137,7 +137,7 @@ proper and clean communication within its teachings and rules. Therefore, I
 don’t see any reason for segregating, but I do believe that good manners
 (_adab_) of communication must be observed.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -172,7 +172,7 @@ Based on the above-mentioned verse, Muslim scholars are of the opinion that a
 woman is allowed to communicate with non-_maḥrams_ within Islamic teachings and
 due to a necessity to do so.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -205,7 +205,7 @@ As for pasting a picture of a woman without _ḥijāb_, this is not allowed at a
 because it propagates immorality and indecency in the community, whereas we have
 been told to propagate what is good and avoid what is evil.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 ### Relationship between opposite genders in the workplace
@@ -235,7 +235,7 @@ keep that always in mind in all their activities and communications.
 Surely, whatever is prohibited by Islam in any other setting is also prohibited
 at the workplace without any change.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -257,7 +257,7 @@ Thus, the game could be allowed if it doesn’t consist of such physical contact
 and there is a legal objective behind it, such as games that lead to
 strengthening knowledge.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -279,7 +279,7 @@ Therefore, a female Muslim should avoid swimming in a public pool where members
 of both genders mix. Of course, there is no harm in swimming with only the same
 gender while the _ʿawrah_ is covered.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -297,7 +297,7 @@ group or party become a sect? Is it not the change in agenda?
 As for what makes a group or party become a sect, I don’t get what you mean
 clearly. I need more explanation. Thank you!
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -337,7 +337,7 @@ the many wonderful and great accomplishments of this group in the era of
 materialism. May Allah bless all devoted and hard-working Muslim brothers and
 sisters for the sake of Islam.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 <!-- TODO: Come back to this repetition -->
@@ -492,7 +492,7 @@ Finally, I call upon my beloved brothers and sisters to unite our force and
 resources for more cooperation among ourselves to foster our mutual love and
 respect.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -521,7 +521,7 @@ from it and give it its real meaning from an Islamic perspective. Surely, Islam
 stands for unity and cooperation among mankind, it also stands for respect of
 the lives, wealth, minds, and lineage of all mankind.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -554,7 +554,7 @@ If they fail to even find a shroud for them or they shroud them with others,
 there is no problem. Their souls have already been taken, and they are living
 different lives in Paradise, _inshāʾ Allah_.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -580,7 +580,7 @@ As for the second point regarding whether they can curse the curser in return or
 not, I would point out that if the curse is baseless and unjustified, then it
 will return to the curser as the Prophet \hon{\PBUH}{\BODY} stated.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -625,7 +625,7 @@ purified can touch” doesn’t mean non-Muslims but, rather, the devils. Verse
 26:210 mentions their inability thus: “...for they are strictly barred from even
 overhearing it.”
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 \QUESTION{140}{19}{5}{Submitted by Saeed from Pakistan on Aug 25, 2003}
@@ -650,7 +650,9 @@ supported by the verses: “And the devils have not brought it down. Nor is it
 appropriate for them, nor are they able to do so” (Al-Shuʿarāʾ, 26:210--211).
 Accordingly, I see no harm in allowing non-Muslims or Muslims without ablution
 to touch and read the Qurʾān, particularly when doing so facilitates learning,
-reflection, and understanding of its divine guidance. Allah Almighty knows best.
+reflection, and understanding of its divine guidance.
+
+\ALLAH_KNOWS_BEST
 
 
 
@@ -686,7 +688,7 @@ one should try to avoid, during vacations, the beaches that are full of
 contradictions with Islamic teachings. Certainly, it would be better not to
 expose Muslim children and adolescents to these beaches.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -728,7 +730,7 @@ real and correct teachings of Islam. We will find that Islam is about justice,
 integration, cooperation, communication and good neighbourly relations with
 others at all levels.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -765,7 +767,7 @@ deeds and behaviour should not be a reference to judge Islam or other religions,
 especially when those behaviours and actions are arbitrary, unjust and
 contradictory to the teachings of the religion those persons claim to follow.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -796,7 +798,7 @@ considering the payments of _zakat_ as the payment of _jizyah_ or any taxes
 imposed by the ruler. In other words, the ruler should try his level best to
 balance between the payment of _zakat_ and _jizyah_ or any other taxes.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -842,7 +844,7 @@ As for the name _jizyah_, there is no prohibition of changing its name and
 calling it a tax or any name they like. This is due to the fact that the essence
 is to contribute to the national economy and welfare of all in the future.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -874,7 +876,7 @@ All in all, the _jizyah_ issue comes under public policy (_siyāsah sharʿīyah_
 which is determined by considering public interest and the consequences of
 actions and deeds.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -904,7 +906,7 @@ their faiths and religions. So, it is justified if a ruler constructs places of
 worship for minorities who have positively contributed to the national economy
 or budget!
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -949,7 +951,7 @@ distorted, not only for non-Muslims but also for Muslims. Let us pray that the
 real Islam, which has a lot of respect for other faiths, prevails for the
 betterment of humanity.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -975,7 +977,7 @@ Therefore, there is no harm in a Muslim nation taking membership in the UN.
 Nowadays, it is highly needed for a large number of Muslim nations to take part
 in it.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -993,7 +995,7 @@ from their participation by propagating Islam and showing the peaceful and human
 face of Islam and its respect for others. Of course, they should not take part
 in any competition based on gambling.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -1023,7 +1025,7 @@ your _halal_ food. Try to find ways and means of introducing your religion to
 them in a very rational and peaceful manner without hurting their feelings and
 emotion. May Allah bless.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -1053,7 +1055,7 @@ disbelieved,” (Āl ʿImrān, 3:137).
 Therefore, there is no prohibition for a Muslim to live in a non-Muslim country;
 rather, it is strongly recommended to mix and communicate with them.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -1096,7 +1098,7 @@ the chances.
 All in all, Islam recommends your kind participation in voluntary activities
 with Muslims as well as with non-Muslims. May Allah bless you!
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -1134,7 +1136,7 @@ summer vacation.
 
 May Allah bless you and guide you and all beloved brothers and sisters.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -1169,7 +1171,7 @@ There are many practical examples that encourage Muslims to seize various
 opportunities to serve the cause of Islam. May Allah guide all of us on the
 right path!
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -1192,7 +1194,7 @@ the meaning of _jihad_ is included in this work.
 Nevertheless, the terms do not matter; the contents are what matter. I do not
 have any objection to calling it ‘jihad’ or ‘volunteerism’.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -1215,7 +1217,7 @@ golden opportunity to introduce the true face of Islam and its wonderful and
 peaceful teachings to non-Muslims. You should do your best to rectify the
 distorted image of Islam and Muslims.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -1247,7 +1249,7 @@ especially, and with other nations in general. In brief, they should play the
 role of good ambassadors of Islam. May Allah guide them and give them wisdom and
 knowledge.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -1353,7 +1355,7 @@ to look for means and ways for treating and attending to the needs of these
 disabled people. May Allah grant every sick Muslim and human being good health
 and longevity.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -1431,7 +1433,7 @@ a flowing river. This indicates that the use of water should be based on need
 and necessity. If there is no need or necessity, it has to be protected and
 saved.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 ### Use of endearments that may sound Un-Islamic
@@ -1449,7 +1451,7 @@ It would be better not to use that word or phrase because nobody has so far seen
 the face of an angel, whereas the comparison should be based on the knowledge of
 both parties. One should be honest and truthful in whatever they say.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -1484,7 +1486,7 @@ To me this issue is very subjective and doesn’t deserve that much discussion,
 especially since the poet has passed away, and we pray to Allah to reward and
 forgive him.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -1536,4 +1538,4 @@ As for remembering Allah in this area, there is no harm in doing so but without
 speaking or uttering the words. All in all, one should try their best not to
 spend a long time there.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST

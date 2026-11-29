@@ -44,7 +44,7 @@ order to overcome such thoughts and dreams.
 
 May Allah grant you good health and protect you against evil and devils.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -104,7 +104,7 @@ sincere worship, upright conduct, constant self-examination, and obedience to
 Allah. May Allah Almighty purify our hearts, refine our character, and grant us
 sincerity in our words and deeds.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -142,7 +142,7 @@ context, you should look for a good female Muslim to become your legal partner.
 Keep praying to Allah in this holy month to assist you in finding an honest,
 lovely, trustworthy and devoted partner. I shall pray for you.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -170,7 +170,7 @@ don’t repeat it again and keep seeking the forgiveness of Allah from time to
 time. As for what happened to you, it could be a punishment or a test from
 Allah. May Allah forgive and strengthen your _īmān_.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -195,7 +195,7 @@ then beware of a war with Allah and His Messenger! But if you repent, you may
 retain your principal—neither inflicting nor suffering harm” (Al-Baqarah,
 2:279).
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -235,7 +235,7 @@ they converted to Islam. Islam changed their lifestyle and made them different
 people. Therefore, she should be thankful to Allah for enabling her to repent in
 this life. May Allah bless her and give her courage and strong _īmān_.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 \QUESTION{7}{7}{1}{Submitted by Farid from France on Aug 25, 2003}
@@ -266,10 +266,8 @@ or sisters’ sons, their fellow women, those \[bondwomen\] in their possession,
 male attendants with no desire, or children who are still unaware of women’s
 nakedness. Let them not stamp their feet, drawing attention to their hidden
 adornments. Turn to Allah in repentance all together, O believers, so that you
-may be successful.” (Al-Nūr, 24:30--31)
-
-Therefore, it prohibits watching erotic images which display the _ʿawrah_ of
-others.
+may be successful.” (Al-Nūr, 24:30--31) Therefore, it prohibits watching erotic
+images which display the _ʿawrah_ of others.
 
 As for your oath, it was improper. You have to stop the prohibited action
 regardless of making an oath. As a Muslim, you have to avoid prohibited deeds
@@ -285,7 +283,7 @@ yourself from channels showing these images. In the future, try to avoid putting
 conditions upon Allah, especially on prohibited issues. May Allah forgive you
 and accept your repentance to Him.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -317,7 +315,7 @@ to you to fill your time in working and communicating with learners and friends
 in order to overcome bad thinking and dreams. May Allah grant you good health
 and protect you against evils and devils.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -344,7 +342,7 @@ a stranger is present. Apart from that, there is no obligation to do so. In
 other words, you are not obliged to cover when making ablution or _ghusl_ in a
 closed bathroom.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -377,7 +375,7 @@ Qurʾānic verse: “Those who believe and whose hearts find comfort in the
 remembrance of Allah. Surely in the remembrance of Allah do hearts find comfort”
 (Al-Raʿd, 13:28) I shall pray to the Almighty to grant you good health.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 ### Characteristics of the imam
@@ -416,7 +414,7 @@ Imam Al-Nasāʾī, Imam Abū Dāwūd, and Imam Ibn Mājah. Some other scholars h
 graded certain _hadiths_ as weak that Al-Albānī graded authentic. All in all,
 there should not be a fight or dispute about this matter.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 ### Prayer delayed because of classes in college
@@ -439,7 +437,7 @@ stepping out to pray will harm your status in the college, then there is no harm
 for you to continue your class and perform the prayer later. This should not,
 however, be a habit or life system. May God bless you.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 ### Prayer delayed because of sleep
@@ -464,7 +462,7 @@ not let Shayṭān play with you by pushing you to delay your prayers. You never
 know if you will wake up from that sleep again if you postpone your prayer. May
 Allah give you strength and guide you always.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 ### Combining prayers in the workplace
@@ -508,9 +506,9 @@ prayers is a duty on the believers at the appointed times” (Al-Nisāʾ, 4:103)
 those who are properly observant of their prayers” (Al-Maʿārij, 70:34), as well
 as other verses on this topic.
 
-May Allah give you more strength and strong īmān.
+May Allah give you more strength and strong _īmān_.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 ### Praying in the workplace with a non-_maḥram_ woman
@@ -532,7 +530,7 @@ non-_maḥram_ at all so long as the prayer is taking place in an open area.
 Accordingly, there is no harm for you to allow your secretary to join you in
 prayers if she wishes to do so.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -561,7 +559,7 @@ forgets a prayer should perform it whenever they wake up or remember it.”
 As for voluntary prayers, one should avoid the prohibited times stated in the
 _hadith_.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -581,7 +579,7 @@ the other. _Jazākum Allah khayran_!
 It is not necessary to do that at all. What you need is to close the space as
 much as you can.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -600,7 +598,7 @@ As far as the man’s _ʿawrah_ in prayer is concerned, the head is not included
 all. Therefore, covering it is not obligatory (_wājib_); it is just a recommended
 act. This is the opinion of the majority of Muslim scholars.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 ### Using perfume while praying
 
@@ -624,7 +622,7 @@ Thus, your prayer while wearing perfume will be valid, _inshāʾ Allah_, keeping
 mind that the acceptance or non-acceptance of the prayer is in the Hands of
 Allah. May Allah accept your prayers, Amen!
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -653,7 +651,7 @@ have recommended _qunūt_.
 I am of the opinion that, nowadays _qunūt_ is strongly recommended and allowed at
 any time, especially in Fajr prayer.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -680,7 +678,7 @@ says: “And do not ever offer funeral prayers for any of their dead, nor stand 
 their grave at burial, for they disbelieved in Allah and His Messenger and died
 rebellious,” (Al-Tawbah, 9:84).
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -705,7 +703,7 @@ However, a woman can perform _ṣalāt al-ghāʾib_ alone if she wishes to do so
 Thus, there is nothing wrong if you perform _ṣalāt al-ghāʾib_ alone for our
 brothers and sisters in Iraq and Palestine at any time you can.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -747,7 +745,7 @@ will grant it victory over the enemies. Thus, increasing _qunūt_ in prayers and
 supplication (_duʿāʾ_) to Allah in the present time is a religious obligation
 upon every Muslim.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -777,7 +775,7 @@ You need to be more consistent in your prayers. Read the Qurʾān and seek advic
 from your beloved fellows. Certainly, Allah will grant you His blessings and
 Mercy. I promise that I will pray for you and your beloved daughter.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -839,7 +837,7 @@ will change our status from bad to good and from being led to being leaders.
 This is the promise of Allah, and we should start changes from the individual
 level to the societal and then to the Ummah at large.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -868,7 +866,7 @@ she was doing before this holy month.
 Accordingly, let us do our level best to change our morals, behavior,
 commitment, and devotion from a lower level to a higher level.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -900,7 +898,7 @@ good behavior and good morals that we learned during the month of Ramaḍān. It
 only through Allah's help that we can defeat Satan after Ramaḍān as well as in
 Ramaḍān.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -927,7 +925,7 @@ mixing, hypocrisy, lying, laziness, backwardness, and disunity among ourselves.
 I am certain that the change is very possible and that it must start at the
 individual level.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -952,7 +950,7 @@ said whoever eats or drinks forgetfully should continue their fast. You should
 know that it happened by Allah's decree. However, you just need to make up your
 fast and repent to Allah. May He accept your fasting.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -1017,7 +1015,7 @@ Glorious Qurʾān: "But whoever is ill or on a journey, then [let them fast] an
 equal number of days after Ramaḍān" (Al-Baqarah, 2:185). You shouldn't be
 worried about being late in making up for these days.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -1040,7 +1038,7 @@ to fasting the days that you missed during Ramaḍān. This fasting is obligator
 and you have to finish with it first. _Inshaʾ Allah_ you will have more
 opportunities in the future to fast the day of ʿArafah.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -1064,8 +1062,6 @@ I remember the _hadith_ that indicates that the best form of optional fasting is
 that of Prophet Dāwūd, who used to fast one day and break fast the following
 day, and so on. Please comment on this subject.
 
-Allah Almighty knows best.
-
 \ANSWER
 
 \ANS_INTRO
@@ -1081,7 +1077,7 @@ Let us strengthen our commitment to this true religion by following its
 teachings, which were meant for the interest of mankind. Thank you for sharing
 this wonderful information. May Allah bless you.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -1124,7 +1120,7 @@ At the very least, every Muslim should include them in their supplications, and
 this is regarded as the least level of īmān as Prophet Muhammad stated in the
 _hadith_.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -1154,11 +1150,11 @@ one's expenses. _Zakat_ is due annually on a lunar-year basis, at the end of a
 lunar year that begins from the day you attained the _niṣāb_. Once all
 conditions are met, then _zakat_ will be compulsory.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
-### Paying zakat on jewellery
+### Paying _zakat_ on jewellery
 
 \QUESTION{37}{37}{1}{Submitted by Muslim on Mar 29, 2004}
 
@@ -1190,7 +1186,7 @@ settle your debts. This is an urgent matter as long as the settlement of the
 debts is concerned. You should not be worried about not paying _zakat_; in your
 situation, it is better to settle the debts first.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -1358,7 +1354,7 @@ also encourages investment and savings among low-income people. All in all, the
 Malaysian experience deserves to be learnt by other Muslims for better and more
 efficient performance of Hajj.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -1431,7 +1427,7 @@ There is no harm in praying _witr_, _tahajjud_, and other supererogatory prayers
 at Muzdalifah and Minā, but it is strongly recommended to focus on making many
 supplications (_duʿāʾ_) as well as reading the Glorious Qurʾān.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -1471,7 +1467,7 @@ that lead to Heaven and avoid all deeds leading to Hellfire.
 I advise you to refer to many good books and articles that have details about
 this miraculous journey. May Allah bless you and guide all of us.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -1517,7 +1513,7 @@ Medina, and his birth will be a sign of the coming end of the world. So, the
 Prophet \hon{\PBUH}{\BODY} didn't meet him at all; he will meet him, God
 willing, on the Day of the Judgment.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -1577,7 +1573,7 @@ Will of Allah!
 All in all, we must have faith in Allah, in our religion, and in the Messenger
 of Allah. With this, the much-awaited dawn will come soon, God willing.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -1628,7 +1624,7 @@ before we leave this life. Our prayers and supplications continue for our
 beloved brothers and sisters in the occupied land Palestine, that Allah will put
 a quick end to their suffering and the atrocities they are being subjected to.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -1691,7 +1687,7 @@ In other words, it was in this journey that the Prophet was commanded by the
 Divine order to perform five daily prayers. Accordingly, the Prophet didn't
 perform any prayer before reaching Al-Aqṣā Mosque.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -1720,7 +1716,7 @@ Therefore, it is justified that the ascension took place from Jerusalem to
 strengthen this unity between the messages of Allah. All in all, the Divine
 order has the right to choose any place for its functions and instructions.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -1765,7 +1761,7 @@ lessons such as honesty, purity, fear of Allah, etc. Thus, the Prophet
 punishments reserved for those who go against the teachings of Allah if they
 don't repent before they die.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -1796,7 +1792,7 @@ All in all, there are so many significances in this miraculous journey and let
 us take this as an occasion to think about our Palestinian brothers and sisters
 who are living for decades under occupation and oppression.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -1894,7 +1890,7 @@ long as you don't impose them on others as obligatory acts or that you limit
 your voluntary performance only to that night. In other words, continue
 performing those prayers and supplications at any time you wish.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -1953,7 +1949,7 @@ these celebrations without looking at them in the context of _maṣlaḥah_. The
 shouldn't take the prophetic statement about innovation without relating it to
 other prophetic statements.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -1985,7 +1981,7 @@ Isrāʾ and Miʿrāj this year by contributing to the causes of oppressed Muslim
 the world especially in Palestine. May Allah strengthen our _īmān_ or
 brotherhood so will feel the pains and difficult times of our fellow Muslims.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -2095,7 +2091,7 @@ and desperation.
 
 May Allah protect our brothers and sisters in Al-Aqṣā.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -2120,7 +2116,7 @@ This statement could be considered as a _bidʿah_, but a good innovation (_bidʿ
 Nevertheless, we should not make an issue out of small matters as long as we are
 consistent in our prayers.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -2146,7 +2142,7 @@ However, you should help that brother to change his stand in this matter.
 Certainly, he can't deny the existence of death. If he believes in death he
 should believe that death is executed by an angel who is called ʿAzrāʾīl.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
 
 
 
@@ -2195,4 +2191,4 @@ and help them to follow the right path.
 Mr. Ali should not be the guide; rather, it is Prophet Muhammad
 \hon{\PBUH}{\BODY} who is. Let us all pray for them.
 
-Allah Almighty knows best.
+\ALLAH_KNOWS_BEST
