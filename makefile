@@ -17,7 +17,8 @@ MACROS = utils/gpp/_macros.pp
 METADATA = metadata.yaml
 FM = content/frontmatter/*.md
 MM = content/mainmatter/*.md
-CONTENT = $(METADATA) $(FM) $(MM)
+BM = content/backmatter/*.md
+CONTENT = $(METADATA) $(FM) $(MM) $(BM)
 
 default: docx
 
